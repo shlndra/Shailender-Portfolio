@@ -313,7 +313,7 @@ export default function LinksPage({ onOpenHome }) {
                       </div>
 
                       <div className="min-w-0 flex-1">
-                        <div className="flex flex-wrap items-center gap-1.5 mb-0.5">
+                        <div className="mb-0.5">
                           <span
                             className={`text-sm font-bold leading-snug ${
                               darkMode
@@ -322,14 +322,14 @@ export default function LinksPage({ onOpenHome }) {
                             } transition-colors`}
                           >
                             {item.title}
+                            {item.featured && (
+                              <Star
+                                size={12}
+                                className="inline-block ml-1.5 -mt-0.5 text-amber-400 fill-amber-400 align-middle"
+                                aria-label="Pinned"
+                              />
+                            )}
                           </span>
-                          {item.featured && (
-                            <Star
-                              size={12}
-                              className="text-amber-400 fill-amber-400 flex-shrink-0"
-                              aria-label="Pinned"
-                            />
-                          )}
                         </div>
 
                         <p
