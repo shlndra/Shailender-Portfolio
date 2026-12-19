@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "meta-muse-ai-setup-guide",
+    title: "Meta Muse AI — Complete Setup Guide",
+    description:
+      "Free downloadable PDF guide from our Reel: set up Meta Muse AI on iPhone, Android, WhatsApp, Mac & Windows, link Gmail/Calendar + ~20 India apps (Zomato, Swiggy, Blinkit, UPI), and configure Sentinel safety approvals.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/meta-muse-ai-setup-guide.pdf",
+    isDownload: true,
+    filename: "meta-muse-ai-setup-guide.pdf",
+    actionLabel: "Download Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "resume-pdf",
     title: "Shailender — Official Resume (PDF)",
     description:
