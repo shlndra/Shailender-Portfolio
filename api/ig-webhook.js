@@ -71,6 +71,26 @@ async function graphRequest(path, { method = "GET", body, token, apiVer }) {
   return { ok: true, status: resp.status, data };
 }
 
+let cachedPageToken = "";
+let cachedPageTokenAt = 0;
+
+async function getPageAccessToken(env) {
+  if (cachedPageToken && Date.now() - cachedPageTokenAt < 30 * 60 * 1000) {
+    return cachedPageToken;
+  }
+  const res = await graphRequest(`/${env.pageId}?fields=access_token`, {
+    method: "GET",
+    token: env.accessToken,
+    apiVer: env.apiVer,
+  });
+  if (res.ok && res.data?.access_token) {
+    cachedPageToken = res.data.access_token;
+    cachedPageTokenAt = Date.now();
+    return cachedPageToken;
+  }
+  return env.accessToken;
+}
+
 async function handleCommentChange(value, env) {
   const commentId = value?.id;
   const commentText = value?.text || "";
@@ -131,9 +151,11 @@ async function handleMessagingEvent(event, env) {
   const guide = resolveGuideById(parsed.guideId);
   if (!guide) return { action: "skip_no_guide" };
 
+  // Meta requires a Page access token for `is_user_follow_business` lookup on IGSIDs.
+  const pageToken = await getPageAccessToken(env);
   const profile = await graphRequest(`/${senderId}?fields=is_user_follow_business`, {
     method: "GET",
-    token: env.accessToken,
+    token: pageToken,
     apiVer: env.apiVer,
   });
 
@@ -200,6 +222,7 @@ export default async function handler(req, res) {
   const appSecret = process.env.META_APP_SECRET || "";
   const env = {
     igUserId: process.env.IG_USER_ID || "",
+    pageId: process.env.FB_PAGE_ID || "1514724125060110",
     accessToken: process.env.IG_ACCESS_TOKEN || "",
     apiVer: process.env.IG_GRAPH_API_VERSION || "v27.0",
   };
@@ -260,5 +283,6 @@ export default async function handler(req, res) {
     }
   }
 
+  console.log("IG webhook processed", { entries: (payload.entry || []).length, results });
   return res.status(200).json({ ok: true, processed: results });
 }
