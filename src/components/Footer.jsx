@@ -4,11 +4,18 @@ import { personalInfo } from '../data/portfolioData';
 import { ArrowUp } from 'lucide-react';
 import { Github, Linkedin } from './Icons';
 
-export default function Footer() {
+export default function Footer({ onOpenLinks }) {
   const { darkMode } = useTheme();
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleOpenLinks = (e) => {
+    if (onOpenLinks && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+      e.preventDefault();
+      onOpenLinks();
+    }
   };
 
   return (
@@ -24,6 +31,18 @@ export default function Footer() {
           </p>
 
           <div className="flex items-center gap-4">
+            <a
+              href="/links"
+              onClick={handleOpenLinks}
+              className={`text-xs font-semibold px-3 py-1.5 rounded-full border transition-all ${
+                darkMode
+                  ? 'border-white/10 text-[#38BDF8] hover:bg-white/5'
+                  : 'border-slate-200 text-indigo-600 hover:bg-indigo-50'
+              }`}
+            >
+              Resources & Links
+            </a>
+
             {/* Social */}
             <div className="flex items-center gap-2">
               {[

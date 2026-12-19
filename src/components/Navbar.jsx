@@ -12,6 +12,7 @@ const navLinks = [
   { name: 'Terminal', href: '#terminal' },
   { name: 'Live Demos', href: '#demos' },
   { name: 'Building', href: '#building' },
+  { name: 'Resources', href: '#resources' },
   { name: 'Contact', href: '#contact' },
 ];
 
@@ -77,13 +78,13 @@ export default function Navbar() {
           </a>
 
           {/* Desktop Links */}
-          <div className="hidden md:flex items-center gap-1">
+          <div className="hidden lg:flex items-center gap-0.5 xl:gap-1">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
                 onClick={(e) => scrollToSection(e, link.href)}
-                className={`relative px-4 py-2 text-sm font-medium rounded-full transition-all duration-300 ${
+                className={`relative px-2.5 xl:px-3.5 py-2 text-xs xl:text-sm font-medium whitespace-nowrap rounded-full transition-all duration-300 ${
                   activeSection === link.href.substring(1)
                     ? darkMode 
                       ? 'text-violet-400 bg-violet-500/10' 
@@ -128,8 +129,8 @@ export default function Navbar() {
             {/* Mobile Hamburger */}
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className={`md:hidden p-2.5 rounded-full transition-all duration-300 ${
-                darkMode ? 'bg-white/5 hover:bg-white/10' : 'bg-black/5 hover:bg-black/10'
+              className={`lg:hidden p-2.5 rounded-full transition-all duration-300 ${
+                darkMode ? 'bg-white/5 hover:bg-white/10 text-white' : 'bg-black/5 hover:bg-black/10 text-slate-800'
               }`}
               aria-label="Toggle menu"
             >
@@ -140,7 +141,7 @@ export default function Navbar() {
       </nav>
 
       {/* Mobile Menu Overlay */}
-      <div className={`fixed inset-0 z-40 md:hidden transition-all duration-500 ${
+      <div className={`fixed inset-0 z-40 lg:hidden transition-all duration-500 ${
         isMobileMenuOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
       }`}>
         {/* Backdrop */}

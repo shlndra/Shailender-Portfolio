@@ -12,6 +12,8 @@ import CurrentlyBuilding from './components/CurrentlyBuilding';
 import ProjectDemos from './components/ProjectDemos';
 import ShailenderAI from './components/ShailenderAI';
 import Blogs from './components/Blogs';
+import Resources from './components/Resources';
+import LinksPage from './components/LinksPage';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
@@ -66,6 +68,31 @@ export default function App() {
   });
 
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
+  const [pathname, setPathname] = useState(() =>
+    typeof window !== 'undefined' ? window.location.pathname : '/'
+  );
+
+  const isLinksRoute = /^\/(links|resources)\/?$/i.test(pathname);
+
+  const navigateTo = (path) => {
+    if (typeof window !== 'undefined' && window.location.pathname !== path) {
+      window.history.pushState({}, '', path);
+      setPathname(path);
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+  };
+
+  useEffect(() => {
+    const handlePopState = () => setPathname(window.location.pathname);
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
+
+  useEffect(() => {
+    document.title = isLinksRoute
+      ? 'Shailender | Resources & Links'
+      : 'Shailender | AI & ML Engineer & Full Stack Developer';
+  }, [isLinksRoute]);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -122,30 +149,37 @@ export default function App() {
         {/* Dot grid overlay */}
         <div className={`fixed inset-0 z-0 pointer-events-none ${darkMode ? 'dot-grid' : 'dot-grid-light'}`} />
 
-        {/* Navbar */}
-        <Navbar />
+        {isLinksRoute ? (
+          <LinksPage onOpenHome={() => navigateTo('/')} />
+        ) : (
+          <>
+            {/* Navbar */}
+            <Navbar />
 
-        {/* Main Content */}
-        <main className="relative z-10">
-          <Hero />
-          <About />
-          <Projects />
-          <Skills />
-          <Experience />
-          <Education />
-          <Certificates />
-          <DeveloperTerminal />
-          <CurrentlyBuilding />
-          <ProjectDemos />
-          <Blogs />
-          <Contact />
-        </main>
+            {/* Main Content */}
+            <main className="relative z-10">
+              <Hero />
+              <About />
+              <Projects />
+              <Skills />
+              <Experience />
+              <Education />
+              <Certificates />
+              <DeveloperTerminal />
+              <CurrentlyBuilding />
+              <ProjectDemos />
+              <Blogs />
+              <Resources onOpenLinks={() => navigateTo('/links')} />
+              <Contact />
+            </main>
 
-        {/* Floating AI Portfolio Assistant */}
-        <ShailenderAI />
+            {/* Floating AI Portfolio Assistant */}
+            <ShailenderAI />
 
-        {/* Footer */}
-        <Footer />
+            {/* Footer */}
+            <Footer onOpenLinks={() => navigateTo('/links')} />
+          </>
+        )}
       </div>
     </ThemeContext.Provider>
   );

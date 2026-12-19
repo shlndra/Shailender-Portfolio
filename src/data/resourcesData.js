@@ -1,0 +1,181 @@
+/**
+ * ============================================================================
+ * RESOURCES & LINKTREE DATA — Edit this single file to add or update links!
+ * ============================================================================
+ * Every change pushed to `main` automatically deploys to BOTH:
+ *   - https://shailender.live/#resources   (Homepage section)
+ *   - https://shailender.live/links        (Standalone mobile-first Linktree)
+ *
+ * HOW TO ADD A NEW RESOURCE:
+ * Copy any object inside `resourcesData` below and update its fields:
+ *
+ *   {
+ *     id: "unique-slug",                  // Short unique ID (used for anchors)
+ *     title: "Resource Title",            // Display name shown on the card
+ *     description: "One-line summary...", // Brief explanation of what's inside
+ *     category: "Notes",                  // e.g. "Resume", "Certificates", "AI & ML", "Guides", "Code", "Links", "Notes"
+ *     type: "PDF",                        // Badge text: "PDF", "Google Drive", "GitHub", "Article", "Web App", "ZIP", etc.
+ *     url: "/resources/my-notes.pdf",     // Local file in public/resources/ OR full https:// URL
+ *     isDownload: true,                   // true = Download button (triggers `download` for local files or direct download links)
+ *     filename: "my-notes.pdf",           // Optional filename when downloading local files
+ *     actionLabel: "Download PDF",        // Optional button label (defaults to "Download" or "Open Link")
+ *     secondaryUrl: "",                   // Optional extra button URL (e.g. GitHub source repo)
+ *     secondaryLabel: "Source",           // Optional label for secondaryUrl
+ *     icon: "file-text",                  // "file-text" | "folder" | "github" | "globe" | "book" | "sparkles" | "code" | "link" | "download"
+ *     featured: false,                    // true = pinned first with Featured badge
+ *     dateAdded: "Dec 2026"               // Optional label shown on the card
+ *   }
+ *
+ * TIPS:
+ * - For files hosted in this repo: drop the file into `public/resources/` and set `url: "/resources/<file>"`.
+ * - For Google Drive direct downloads: use `https://drive.google.com/uc?export=download&id=YOUR_FILE_ID`.
+ * - New categories automatically appear as filter tabs on both `/#resources` and `/links`.
+ */
+
+export const resourcesMeta = {
+  eyebrow: "Resources & Quick Links",
+  headingStart: "Downloads &",
+  headingHighlight: "Resource Hub",
+  subtitle:
+    "All my verified resumes, credentials, technical guides, live apps, and downloadable resources in one place — built to share directly from my bio.",
+  bioTagline: "B.Tech CSE (AI & ML) • Software Engineer • Full Stack Builder",
+  bioDescription:
+    "Download my resume, explore technical guides & credentials, or jump straight into live projects.",
+  linksPath: "/links",
+};
+
+export const resourcesData = [
+  {
+    id: "resume-pdf",
+    title: "Shailender — Official Resume (PDF)",
+    description:
+      "Latest ATS-friendly resume covering AI/ML projects, Data Science internships, Velrix Core, and technical stack.",
+    category: "Resume",
+    type: "PDF",
+    url: "/Shailender_Resume.pdf",
+    isDownload: true,
+    filename: "Shailender_Resume.pdf",
+    actionLabel: "Download PDF",
+    icon: "file-text",
+    featured: true,
+    dateAdded: "Updated Nov 2026",
+  },
+  {
+    id: "certificates-drive",
+    title: "Verified Certificates & Credentials",
+    description:
+      "Google Drive folder containing NVIDIA Academy GenAI, ISRO/IIRS (Grade A+), and university leadership certificates.",
+    category: "Certificates",
+    type: "Google Drive",
+    url: "https://drive.google.com/drive/folders/1X9_riu_DRJz2M8WQvcGbVJbUFPYy5GcS",
+    isDownload: false,
+    actionLabel: "Open Folder",
+    icon: "folder",
+    featured: true,
+    dateAdded: "Verified",
+  },
+  {
+    id: "github-profile",
+    title: "GitHub — Open-Source Code & Repos",
+    description:
+      "Source code for machine learning pipelines, web apps, NLP scripts, and engineering experiments.",
+    category: "Code",
+    type: "GitHub",
+    url: "https://github.com/shlndra",
+    isDownload: false,
+    actionLabel: "Explore GitHub",
+    icon: "github",
+    featured: true,
+    dateAdded: "Active",
+  },
+  {
+    id: "the-verdict-demo",
+    title: "The Verdict — AI Courtroom Simulator",
+    description:
+      "Live interactive courtroom advocacy simulator for India's criminal law framework (BNS, BNSS, BSA).",
+    category: "AI & ML",
+    type: "Web App",
+    url: "https://the-verdict-eta.vercel.app",
+    isDownload: false,
+    actionLabel: "Launch App",
+    secondaryUrl: "https://github.com/shlndra/Courtroom_Simulator",
+    secondaryLabel: "Source",
+    icon: "sparkles",
+    featured: false,
+    dateAdded: "Live",
+  },
+  {
+    id: "chess-ai-demo",
+    title: "3D Chess AI — Browser Chess Engine",
+    description:
+      "Playable minimax chess AI with alpha-beta pruning and heuristic board evaluation directly in your browser.",
+    category: "Code",
+    type: "Web App",
+    url: "https://shlndra.github.io/chess-ai/",
+    isDownload: false,
+    actionLabel: "Play Demo",
+    secondaryUrl: "https://github.com/shlndra/chess-ai",
+    secondaryLabel: "Source",
+    icon: "code",
+    featured: false,
+    dateAdded: "Live",
+  },
+  {
+    id: "smartlane-demo",
+    title: "SmartLane — Fleet & Hazard Telemetry",
+    description:
+      "Real-time transit safety and incident telemetry portal built with Node.js, Firebase streams, and WebSockets.",
+    category: "Code",
+    type: "Web App",
+    url: "https://smart-lane-git-main-shlndras-projects.vercel.app",
+    isDownload: false,
+    actionLabel: "Open App",
+    secondaryUrl: "https://github.com/shlndra/SmartLane",
+    secondaryLabel: "Source",
+    icon: "globe",
+    featured: false,
+    dateAdded: "Live",
+  },
+  {
+    id: "dsa-guide-article",
+    title: "DSA Learning Guide & Practice Mindset",
+    description:
+      "Article on overcoming early DSA blocks and building a disciplined algorithmic problem-solving system.",
+    category: "Guides",
+    type: "Article",
+    url: "https://medium.com/@shlndra/my-struggle-with-dsa-failing-frustration-and-moving-forward-ed1ce2925ae1",
+    isDownload: false,
+    actionLabel: "Read Guide",
+    icon: "book",
+    featured: false,
+    dateAdded: "July 2025",
+  },
+  {
+    id: "ai-guide-article",
+    title: "Why Learning AI Is Essential Today",
+    description:
+      "A practical breakdown of how students and developers can position themselves effectively in the AI era.",
+    category: "AI & ML",
+    type: "Article",
+    url: "https://medium.com/@shlndra/why-learning-ai-is-essential-in-todays-world-0eeeac610c7b",
+    isDownload: false,
+    actionLabel: "Read Guide",
+    icon: "book",
+    featured: false,
+    dateAdded: "August 2025",
+  },
+  {
+    id: "velrix-core",
+    title: "Velrix Core — Official E-Commerce Store",
+    description:
+      "My GST-registered, MSME-certified fashion e-commerce venture built with Node.js, Supabase, Razorpay, and BlueDart API.",
+    category: "Links",
+    type: "Website",
+    url: "https://velrixcore.com",
+    isDownload: false,
+    actionLabel: "Visit Store",
+    icon: "link",
+    featured: false,
+    dateAdded: "Venture",
+  },
+];
