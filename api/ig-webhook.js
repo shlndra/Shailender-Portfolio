@@ -256,7 +256,15 @@ export default async function handler(req, res) {
 
   const rawBody = await readRawBody(req);
   const sig = req.headers?.["x-hub-signature-256"] || "";
-  if (!verifySignature(rawBody, sig, appSecret)) {
+  const sigOk = verifySignature(rawBody, sig, appSecret);
+  if (!sigOk) {
+    console.warn("IG webhook signature rejected", {
+      hasSig: Boolean(sig),
+      sigLen: String(sig).length,
+      bodyLen: rawBody.length,
+      bodyType: typeof req.body,
+      ua: String(req.headers?.["user-agent"] || ""),
+    });
     return res.status(401).json({ ok: false, error: "Invalid signature" });
   }
 
