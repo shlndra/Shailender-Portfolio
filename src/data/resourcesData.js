@@ -46,6 +46,51 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "bot-vs-ai-agent-practical-guide",
+    title: "Bot vs AI Agent — Practical Builder's Guide",
+    description:
+      "Free educational PDF guide: 4-step Bot automation loop vs AI Agent architecture (Model + Tools + Memory), ethical rules against vote manipulation, and a starter blueprint to automate emails, inquiries, scheduling & reports.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/bot-vs-ai-agent-practical-guide.pdf",
+    isDownload: true,
+    filename: "bot-vs-ai-agent-practical-guide.pdf",
+    actionLabel: "Download Guide",
+    icon: "sparkles",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
+    id: "learn-agentic-ai-free-guide",
+    title: "How to Learn Agentic AI for FREE (Zero Paid Courses)",
+    description:
+      "Complete free roadmap to learn Agentic AI from zero: 4 verified industry-leading courses (including 1 free certificate), exact weekly schedule, honesty notes on free vs paid tiers, and ready-to-use prompts.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/learn-agentic-ai-free-guide.pdf",
+    isDownload: true,
+    filename: "learn-agentic-ai-free-guide.pdf",
+    actionLabel: "Download Free Guide",
+    icon: "sparkles",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
+    id: "india-sovereign-ai-eka1-playbook",
+    title: "India Sovereign AI & EKA-1 Playbook (2026–27)",
+    description:
+      "Free downloadable PDF playbook from our Reel: official EKA-1 links (Hugging Face & AIKosh), hybrid Mamba-2 + MoE breakdown, verified BCG/ADP India AI metrics, Jio-Accenture $480M summary, and starter prompts.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/india-sovereign-ai-eka1-playbook.pdf",
+    isDownload: true,
+    filename: "india-sovereign-ai-eka1-playbook.pdf",
+    actionLabel: "Download Playbook",
+    icon: "sparkles",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "ai-agent-2027-roadmap-guide",
     title: "AI Agent 2027 Roadmap — India Edition",
     description:

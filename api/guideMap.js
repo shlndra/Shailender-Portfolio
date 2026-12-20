@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "ai-agent-2027-roadmap-guide";
+export const DEFAULT_GUIDE_ID = "bot-vs-ai-agent-practical-guide";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -20,10 +20,31 @@ export const guidesById = {
     "title": "AI Agent 2027 Roadmap — India Edition",
     "keyword": "agent",
     "pdfUrl": "https://shailender.live/resources/ai-agent-2027-roadmap-guide.pdf"
+  },
+  "india-sovereign-ai-eka1-playbook": {
+    "id": "india-sovereign-ai-eka1-playbook",
+    "title": "India Sovereign AI & EKA-1 Playbook (2026–27)",
+    "keyword": "eka",
+    "pdfUrl": "https://shailender.live/resources/india-sovereign-ai-eka1-playbook.pdf"
+  },
+  "learn-agentic-ai-free-guide": {
+    "id": "learn-agentic-ai-free-guide",
+    "title": "How to Learn Agentic AI for FREE (Zero Paid Courses)",
+    "keyword": "learn",
+    "pdfUrl": "https://shailender.live/resources/learn-agentic-ai-free-guide.pdf"
+  },
+  "bot-vs-ai-agent-practical-guide": {
+    "id": "bot-vs-ai-agent-practical-guide",
+    "title": "Bot vs AI Agent — Practical Builder's Guide",
+    "keyword": "agent",
+    "pdfUrl": "https://shailender.live/resources/bot-vs-ai-agent-practical-guide.pdf"
   }
 };
 
 export const mediaToGuideId = {
   "18184320139431949": "meta-muse-ai-setup-guide",
-  "18095598746252575": "ai-agent-2027-roadmap-guide"
+  "18095598746252575": "ai-agent-2027-roadmap-guide",
+  "18672334129029729": "india-sovereign-ai-eka1-playbook",
+  "18092219189706255": "learn-agentic-ai-free-guide",
+  "18093488771300435": "bot-vs-ai-agent-practical-guide"
 };
