@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "ai-agent-2027-roadmap-guide",
+    title: "AI Agent 2027 Roadmap — India Edition",
+    description:
+      "Free downloadable PDF roadmap from our Reel: verified OpenAI (4% -> 83%) and Tracxn Voice AI ($36M) India data, Chatbot vs Agent architecture breakdown, and a practical 30-day plan to build AI workflows.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/ai-agent-2027-roadmap-guide.pdf",
+    isDownload: true,
+    filename: "ai-agent-2027-roadmap-guide.pdf",
+    actionLabel: "Download Guide",
+    icon: "sparkles",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "meta-muse-ai-setup-guide",
     title: "Meta Muse AI — Complete Setup Guide",
     description:

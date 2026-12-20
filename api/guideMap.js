@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "meta-muse-ai-setup-guide";
+export const DEFAULT_GUIDE_ID = "ai-agent-2027-roadmap-guide";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -14,9 +14,16 @@ export const guidesById = {
     "title": "Meta Muse AI — Complete Setup Guide",
     "keyword": "guide",
     "pdfUrl": "https://shailender.live/resources/meta-muse-ai-setup-guide.pdf"
+  },
+  "ai-agent-2027-roadmap-guide": {
+    "id": "ai-agent-2027-roadmap-guide",
+    "title": "AI Agent 2027 Roadmap — India Edition",
+    "keyword": "agent",
+    "pdfUrl": "https://shailender.live/resources/ai-agent-2027-roadmap-guide.pdf"
   }
 };
 
 export const mediaToGuideId = {
-  "18184320139431949": "meta-muse-ai-setup-guide"
+  "18184320139431949": "meta-muse-ai-setup-guide",
+  "18095598746252575": "ai-agent-2027-roadmap-guide"
 };
