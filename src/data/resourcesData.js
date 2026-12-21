@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "bigg-boss-ai-agent-squad-guide",
+    title: "Build Your Free AI Agent Squad (Bigg Boss 20 Edition)",
+    description:
+      "Free hands-on roadmap inspired by our Bigg Boss 20 AI Agent Squad Reel: official free links for Google AI Studio, DeepLearning.AI free videos, Hugging Face AI Agents Course (free certificate), Microsoft's 18-lesson GitHub repo, and Google × Kaggle 5-Day Agents Intensive.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/bigg-boss-ai-agent-squad-guide.pdf",
+    isDownload: true,
+    filename: "bigg-boss-ai-agent-squad-guide.pdf",
+    actionLabel: "Download Squad Guide",
+    icon: "sparkles",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "bot-vs-ai-agent-practical-guide",
     title: "Bot vs AI Agent — Practical Builder's Guide",
     description:

@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "bot-vs-ai-agent-practical-guide";
+export const DEFAULT_GUIDE_ID = "bigg-boss-ai-agent-squad-guide";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -38,6 +38,12 @@ export const guidesById = {
     "title": "Bot vs AI Agent — Practical Builder's Guide",
     "keyword": "agent",
     "pdfUrl": "https://shailender.live/resources/bot-vs-ai-agent-practical-guide.pdf"
+  },
+  "bigg-boss-ai-agent-squad-guide": {
+    "id": "bigg-boss-ai-agent-squad-guide",
+    "title": "Build Your Free AI Agent Squad (Bigg Boss 20 Edition)",
+    "keyword": "squad",
+    "pdfUrl": "https://shailender.live/resources/bigg-boss-ai-agent-squad-guide.pdf"
   }
 };
 
@@ -46,5 +52,6 @@ export const mediaToGuideId = {
   "18095598746252575": "ai-agent-2027-roadmap-guide",
   "18672334129029729": "india-sovereign-ai-eka1-playbook",
   "18092219189706255": "learn-agentic-ai-free-guide",
-  "18093488771300435": "bot-vs-ai-agent-practical-guide"
+  "18093488771300435": "bot-vs-ai-agent-practical-guide",
+  "18119744321127409": "bigg-boss-ai-agent-squad-guide"
 };
