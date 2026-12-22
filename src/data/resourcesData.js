@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "create-games-with-ai-playbook",
+    title: "How to Create Games Using AI (₹0 Starter Playbook)",
+    description:
+      "Step-by-step beginner-to-indie guide to building games with AI: Rosebud AI, Meshy 3D, Godot + Cursor, Unity Personal, Suno audio rules, and Google Genie 4 world models — with prompts and licensing warnings.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/create-games-with-ai-playbook.pdf",
+    isDownload: true,
+    filename: "create-games-with-ai-playbook.pdf",
+    actionLabel: "Download Game Dev Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "ai-zero-to-advance-free-roadmap",
     title: "AI Zero → Advance Free Roadmap (₹0 Complete Guide)",
     description:

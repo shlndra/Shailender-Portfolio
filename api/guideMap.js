@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "ai-zero-to-advance-free-roadmap";
+export const DEFAULT_GUIDE_ID = "create-games-with-ai-playbook";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -50,6 +50,12 @@ export const guidesById = {
     "title": "AI Zero → Advance Free Roadmap (₹0 Complete Guide)",
     "keyword": "roadmap",
     "pdfUrl": "https://shailender.live/resources/ai-zero-to-advance-free-roadmap.pdf"
+  },
+  "create-games-with-ai-playbook": {
+    "id": "create-games-with-ai-playbook",
+    "title": "How to Create Games Using AI (₹0 Starter Playbook)",
+    "keyword": "game",
+    "pdfUrl": "https://shailender.live/resources/create-games-with-ai-playbook.pdf"
   }
 };
 
@@ -60,5 +66,6 @@ export const mediaToGuideId = {
   "18092219189706255": "learn-agentic-ai-free-guide",
   "18093488771300435": "bot-vs-ai-agent-practical-guide",
   "18119744321127409": "bigg-boss-ai-agent-squad-guide",
-  "18138044032769048": "ai-zero-to-advance-free-roadmap"
+  "18138044032769048": "ai-zero-to-advance-free-roadmap",
+  "18227534419341411": "create-games-with-ai-playbook"
 };
