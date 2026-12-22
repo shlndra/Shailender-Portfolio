@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "create-games-with-ai-playbook";
+export const DEFAULT_GUIDE_ID = "real-vs-ai-checker-and-builder-guide";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -56,6 +56,12 @@ export const guidesById = {
     "title": "How to Create Games Using AI (₹0 Starter Playbook)",
     "keyword": "game",
     "pdfUrl": "https://shailender.live/resources/create-games-with-ai-playbook.pdf"
+  },
+  "real-vs-ai-checker-and-builder-guide": {
+    "id": "real-vs-ai-checker-and-builder-guide",
+    "title": "Real vs AI Viral Image Checker + ₹0 AI Skills Guide",
+    "keyword": "check",
+    "pdfUrl": "https://shailender.live/resources/real-vs-ai-checker-and-builder-guide.pdf"
   }
 };
 
@@ -67,5 +73,6 @@ export const mediaToGuideId = {
   "18093488771300435": "bot-vs-ai-agent-practical-guide",
   "18119744321127409": "bigg-boss-ai-agent-squad-guide",
   "18138044032769048": "ai-zero-to-advance-free-roadmap",
-  "18227534419341411": "create-games-with-ai-playbook"
+  "18227534419341411": "create-games-with-ai-playbook",
+  "17903621520654588": "real-vs-ai-checker-and-builder-guide"
 };

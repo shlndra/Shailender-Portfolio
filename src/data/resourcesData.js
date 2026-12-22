@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "real-vs-ai-checker-and-builder-guide",
+    title: "Real vs AI Viral Image Checker + ₹0 AI Skills Guide",
+    description:
+      "60-second workflow to verify whether a viral photo is real or AI-generated (Google Lens, SynthID Detector, Hive Moderation) plus a ₹0 roadmap to build 3 compounding AI skills.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/real-vs-ai-checker-and-builder-guide.pdf",
+    isDownload: true,
+    filename: "real-vs-ai-checker-and-builder-guide.pdf",
+    actionLabel: "Download Free Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "create-games-with-ai-playbook",
     title: "How to Create Games Using AI (₹0 Starter Playbook)",
     description:
