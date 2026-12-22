@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "ai-zero-to-advance-free-roadmap",
+    title: "AI Zero → Advance Free Roadmap (₹0 Complete Guide)",
+    description:
+      "Step-by-step 5-level free AI learning roadmap from absolute zero (no coding) through Python, Deep Learning, LLMs/RAG, and production Agentic AI — including 5 verified free certificates, weekly study plan, and starter prompts.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/ai-zero-to-advance-free-roadmap.pdf",
+    isDownload: true,
+    filename: "ai-zero-to-advance-free-roadmap.pdf",
+    actionLabel: "Download Free Roadmap",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "bigg-boss-ai-agent-squad-guide",
     title: "Build Your Free AI Agent Squad (Bigg Boss 20 Edition)",
     description:

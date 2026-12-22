@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "bigg-boss-ai-agent-squad-guide";
+export const DEFAULT_GUIDE_ID = "ai-zero-to-advance-free-roadmap";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -44,6 +44,12 @@ export const guidesById = {
     "title": "Build Your Free AI Agent Squad (Bigg Boss 20 Edition)",
     "keyword": "squad",
     "pdfUrl": "https://shailender.live/resources/bigg-boss-ai-agent-squad-guide.pdf"
+  },
+  "ai-zero-to-advance-free-roadmap": {
+    "id": "ai-zero-to-advance-free-roadmap",
+    "title": "AI Zero → Advance Free Roadmap (₹0 Complete Guide)",
+    "keyword": "roadmap",
+    "pdfUrl": "https://shailender.live/resources/ai-zero-to-advance-free-roadmap.pdf"
   }
 };
 
@@ -53,5 +59,6 @@ export const mediaToGuideId = {
   "18672334129029729": "india-sovereign-ai-eka1-playbook",
   "18092219189706255": "learn-agentic-ai-free-guide",
   "18093488771300435": "bot-vs-ai-agent-practical-guide",
-  "18119744321127409": "bigg-boss-ai-agent-squad-guide"
+  "18119744321127409": "bigg-boss-ai-agent-squad-guide",
+  "18138044032769048": "ai-zero-to-advance-free-roadmap"
 };
