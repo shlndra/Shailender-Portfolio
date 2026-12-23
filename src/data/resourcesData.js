@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "gemini-connected-apps-india-guide",
+    title: "Google Gemini Connected Apps India — 60s Setup Guide",
+    description:
+      "Step-by-step setup guide for Google's Connected Apps in India (Dec 22, 2026): all 8 supported apps, how @mentions work, live ₹ cart building, why Blinkit isn't here yet, and safe checkout rules.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/gemini-connected-apps-india-guide.pdf",
+    isDownload: true,
+    filename: "gemini-connected-apps-india-guide.pdf",
+    actionLabel: "Download Free Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "opus-5-5-vs-5-6-comparison-guide",
     title: "Claude Opus 5.5 vs 5.6 — Cheat Sheet & Upgrade Guide",
     description:

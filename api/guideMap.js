@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "opus-5-5-vs-5-6-comparison-guide";
+export const DEFAULT_GUIDE_ID = "gemini-connected-apps-india-guide";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -68,6 +68,12 @@ export const guidesById = {
     "title": "Claude Opus 5.5 vs 5.6 — Cheat Sheet & Upgrade Guide",
     "keyword": "opus",
     "pdfUrl": "https://shailender.live/resources/opus-5-5-vs-5-6-comparison-guide.pdf"
+  },
+  "gemini-connected-apps-india-guide": {
+    "id": "gemini-connected-apps-india-guide",
+    "title": "Google Gemini Connected Apps India — 60s Setup Guide",
+    "keyword": "apps",
+    "pdfUrl": "https://shailender.live/resources/gemini-connected-apps-india-guide.pdf"
   }
 };
 
@@ -81,5 +87,6 @@ export const mediaToGuideId = {
   "18138044032769048": "ai-zero-to-advance-free-roadmap",
   "18227534419341411": "create-games-with-ai-playbook",
   "17903621520654588": "real-vs-ai-checker-and-builder-guide",
-  "18219983059368966": "opus-5-5-vs-5-6-comparison-guide"
+  "18219983059368966": "opus-5-5-vs-5-6-comparison-guide",
+  "18014323668007186": "gemini-connected-apps-india-guide"
 };
