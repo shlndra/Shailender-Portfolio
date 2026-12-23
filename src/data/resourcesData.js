@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "opus-5-5-vs-5-6-comparison-guide",
+    title: "Claude Opus 5.5 vs 5.6 — Cheat Sheet & Upgrade Guide",
+    description:
+      "Side-by-side Claude Opus 5.5 vs 5.6 comparison cheat sheet: BenchCAD 2.1, FrontierCode 2.0, Terminal-Bench 4.1, OSWorld 2.1, API pricing, safety fallbacks, and migration checklist.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/opus-5-5-vs-5-6-comparison-guide.pdf",
+    isDownload: true,
+    filename: "opus-5-5-vs-5-6-comparison-guide.pdf",
+    actionLabel: "Download Free Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "real-vs-ai-checker-and-builder-guide",
     title: "Real vs AI Viral Image Checker + ₹0 AI Skills Guide",
     description:

@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "real-vs-ai-checker-and-builder-guide";
+export const DEFAULT_GUIDE_ID = "opus-5-5-vs-5-6-comparison-guide";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -62,6 +62,12 @@ export const guidesById = {
     "title": "Real vs AI Viral Image Checker + ₹0 AI Skills Guide",
     "keyword": "check",
     "pdfUrl": "https://shailender.live/resources/real-vs-ai-checker-and-builder-guide.pdf"
+  },
+  "opus-5-5-vs-5-6-comparison-guide": {
+    "id": "opus-5-5-vs-5-6-comparison-guide",
+    "title": "Claude Opus 5.5 vs 5.6 — Cheat Sheet & Upgrade Guide",
+    "keyword": "opus",
+    "pdfUrl": "https://shailender.live/resources/opus-5-5-vs-5-6-comparison-guide.pdf"
   }
 };
 
@@ -74,5 +80,6 @@ export const mediaToGuideId = {
   "18119744321127409": "bigg-boss-ai-agent-squad-guide",
   "18138044032769048": "ai-zero-to-advance-free-roadmap",
   "18227534419341411": "create-games-with-ai-playbook",
-  "17903621520654588": "real-vs-ai-checker-and-builder-guide"
+  "17903621520654588": "real-vs-ai-checker-and-builder-guide",
+  "18219983059368966": "opus-5-5-vs-5-6-comparison-guide"
 };
