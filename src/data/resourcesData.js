@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "swiggy-zomato-hidden-fees-checklist",
+    title: "Food Delivery Hidden Fees & Dark Patterns — Smart Order Checklist",
+    description:
+      "Free 1-page printable breakdown of the Dec 22, 2026 Rajya Sabha food-delivery fee debate (₹1–₹2 → ₹15 platform fee, 25–30% restaurant commission, algorithm visibility), plus 7 practical ways to spot dark patterns and cut your Swiggy & Zomato bills.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/swiggy-zomato-hidden-fees-checklist.pdf",
+    isDownload: true,
+    filename: "swiggy-zomato-hidden-fees-checklist.pdf",
+    actionLabel: "Download Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "upi-dec31-cap-and-scam-safety-guide",
     title: "UPI Dec 31 Cap — Truth & Anti-Scam Safety Checklist",
     description:

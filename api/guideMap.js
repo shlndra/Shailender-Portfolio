@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "upi-dec31-cap-and-scam-safety-guide";
+export const DEFAULT_GUIDE_ID = "swiggy-zomato-hidden-fees-checklist";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -80,6 +80,12 @@ export const guidesById = {
     "title": "UPI Dec 31 Cap — Truth & Anti-Scam Safety Checklist",
     "keyword": "upi",
     "pdfUrl": "https://shailender.live/resources/upi-dec31-cap-and-scam-safety-guide.pdf"
+  },
+  "swiggy-zomato-hidden-fees-checklist": {
+    "id": "swiggy-zomato-hidden-fees-checklist",
+    "title": "Food Delivery Hidden Fees & Dark Patterns — Smart Order Checklist",
+    "keyword": "bill",
+    "pdfUrl": "https://shailender.live/resources/swiggy-zomato-hidden-fees-checklist.pdf"
   }
 };
 
@@ -95,5 +101,6 @@ export const mediaToGuideId = {
   "17903621520654588": "real-vs-ai-checker-and-builder-guide",
   "18219983059368966": "opus-5-5-vs-5-6-comparison-guide",
   "18014323668007186": "gemini-connected-apps-india-guide",
-  "18139380535755370": "upi-dec31-cap-and-scam-safety-guide"
+  "18139380535755370": "upi-dec31-cap-and-scam-safety-guide",
+  "18001211775067681": "swiggy-zomato-hidden-fees-checklist"
 };
