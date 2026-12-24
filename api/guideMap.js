@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "gemini-connected-apps-india-guide";
+export const DEFAULT_GUIDE_ID = "upi-dec31-cap-and-scam-safety-guide";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -74,6 +74,12 @@ export const guidesById = {
     "title": "Google Gemini Connected Apps India — 60s Setup Guide",
     "keyword": "apps",
     "pdfUrl": "https://shailender.live/resources/gemini-connected-apps-india-guide.pdf"
+  },
+  "upi-dec31-cap-and-scam-safety-guide": {
+    "id": "upi-dec31-cap-and-scam-safety-guide",
+    "title": "UPI Dec 31 Cap — Truth & Anti-Scam Safety Checklist",
+    "keyword": "upi",
+    "pdfUrl": "https://shailender.live/resources/upi-dec31-cap-and-scam-safety-guide.pdf"
   }
 };
 

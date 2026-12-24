@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "upi-dec31-cap-and-scam-safety-guide",
+    title: "UPI Dec 31 Cap — Truth & Anti-Scam Safety Checklist",
+    description:
+      "Free 1-page printable truth sheet on NPCI's Dec 31, 2026 30% UPI market share cap (PhonePe 44.93%, Google Pay 31.41%, Paytm 7.85%, Navi 5.50%), MDR rumors, plus a 6-step anti-scam checklist against fake KYC links and AI voice-clone panic calls.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/upi-dec31-cap-and-scam-safety-guide.pdf",
+    isDownload: true,
+    filename: "upi-dec31-cap-and-scam-safety-guide.pdf",
+    actionLabel: "Download Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "gemini-connected-apps-india-guide",
     title: "Google Gemini Connected Apps India — 60s Setup Guide",
     description:
