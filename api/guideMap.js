@@ -94,5 +94,6 @@ export const mediaToGuideId = {
   "18227534419341411": "create-games-with-ai-playbook",
   "17903621520654588": "real-vs-ai-checker-and-builder-guide",
   "18219983059368966": "opus-5-5-vs-5-6-comparison-guide",
-  "18014323668007186": "gemini-connected-apps-india-guide"
+  "18014323668007186": "gemini-connected-apps-india-guide",
+  "18139380535755370": "upi-dec31-cap-and-scam-safety-guide"
 };
