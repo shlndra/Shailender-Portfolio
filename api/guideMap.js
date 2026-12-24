@@ -77,13 +77,13 @@ export const guidesById = {
   },
   "upi-dec31-cap-and-scam-safety-guide": {
     "id": "upi-dec31-cap-and-scam-safety-guide",
-    "title": "UPI Dec 31 Cap — Truth & Anti-Scam Safety Checklist",
+    "title": "UPI Dec 31 Cap — Truth & Anti-Scam Sheet",
     "keyword": "upi",
     "pdfUrl": "https://shailender.live/resources/upi-dec31-cap-and-scam-safety-guide.pdf"
   },
   "swiggy-zomato-hidden-fees-checklist": {
     "id": "swiggy-zomato-hidden-fees-checklist",
-    "title": "Food Delivery Hidden Fees & Dark Patterns — Smart Order Checklist",
+    "title": "Zomato & Swiggy Hidden Fees",
     "keyword": "bill",
     "pdfUrl": "https://shailender.live/resources/swiggy-zomato-hidden-fees-checklist.pdf"
   }

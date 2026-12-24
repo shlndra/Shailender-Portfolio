@@ -47,9 +47,9 @@ export const resourcesMeta = {
 export const resourcesData = [
   {
     id: "swiggy-zomato-hidden-fees-checklist",
-    title: "Food Delivery Hidden Fees & Dark Patterns — Smart Order Checklist",
+    title: "Zomato & Swiggy Hidden Fees",
     description:
-      "Free 1-page printable breakdown of the Dec 22, 2026 Rajya Sabha food-delivery fee debate (₹1–₹2 → ₹15 platform fee, 25–30% restaurant commission, algorithm visibility), plus 7 practical ways to spot dark patterns and cut your Swiggy & Zomato bills.",
+      "Attractive 2-page visual cheat sheet breaking down the Dec 2026 Rajya Sabha Zomato & Swiggy debate (₹1–2 → ₹15 platform fee, 25–30% commission), ₹200 vs ₹318 visual bar chart, 6 dark patterns, clickable comparison/complaint links, and copy-paste dispute scripts.",
     category: "Guides",
     type: "PDF",
     url: "/resources/swiggy-zomato-hidden-fees-checklist.pdf",
@@ -62,9 +62,9 @@ export const resourcesData = [
   },
   {
     id: "upi-dec31-cap-and-scam-safety-guide",
-    title: "UPI Dec 31 Cap — Truth & Anti-Scam Safety Checklist",
+    title: "UPI Dec 31 Cap — Truth & Anti-Scam Sheet",
     description:
-      "Free 1-page printable truth sheet on NPCI's Dec 31, 2026 30% UPI market share cap (PhonePe 44.93%, Google Pay 31.41%, Paytm 7.85%, Navi 5.50%), MDR rumors, plus a 6-step anti-scam checklist against fake KYC links and AI voice-clone panic calls.",
+      "Attractive 2-page visual cheat sheet on NPCI's Dec 31, 2026 30% UPI market share cap: visual share bar chart (PhonePe 44.9%, GPay 31.4%, Paytm 7.9%, Navi 5.5%), myth vs reality, 5 fake KYC / AI voice scam traps, clickable NPCI/RBI/1930 links, and WhatsApp family forward.",
     category: "Guides",
     type: "PDF",
     url: "/resources/upi-dec31-cap-and-scam-safety-guide.pdf",
