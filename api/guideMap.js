@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "swiggy-zomato-hidden-fees-checklist";
+export const DEFAULT_GUIDE_ID = "india-jan1-2027-phone-bank-rules-guide";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -86,6 +86,12 @@ export const guidesById = {
     "title": "Zomato & Swiggy Hidden Fees",
     "keyword": "bill",
     "pdfUrl": "https://shailender.live/resources/swiggy-zomato-hidden-fees-checklist.pdf"
+  },
+  "india-jan1-2027-phone-bank-rules-guide": {
+    "id": "india-jan1-2027-phone-bank-rules-guide",
+    "title": "Jan 1, 2027 — 3 New Phone & Bank Rules",
+    "keyword": "jan1",
+    "pdfUrl": "https://shailender.live/resources/india-jan1-2027-phone-bank-rules-guide.pdf"
   }
 };
 

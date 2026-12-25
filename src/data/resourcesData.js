@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "india-jan1-2027-phone-bank-rules-guide",
+    title: "Jan 1, 2027 — 3 New Phone & Bank Rules",
+    description:
+      "Attractive 2-page visual cheat sheet covering India's January 1, 2027 rules: DoT SIM-binding for WhatsApp/Telegram/Signal/Snapchat, RBI ≤₹500 SMS alert table (HDFC, ICICI, Canara), e-commerce dark-pattern rules, 3-minute setup checklist, FAQs, and clickable official links.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/india-jan1-2027-phone-bank-rules-guide.pdf",
+    isDownload: true,
+    filename: "india-jan1-2027-phone-bank-rules-guide.pdf",
+    actionLabel: "Download Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "swiggy-zomato-hidden-fees-checklist",
     title: "Zomato & Swiggy Hidden Fees",
     description:
