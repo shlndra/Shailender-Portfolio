@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "india-chatgpt-2026-free-prompts-playbook",
+    title: "ChatGPT 2026 — India #1 Playbook",
+    description:
+      "Attractive 2-page visual playbook breaking down OpenAI's official 2026 in ChatGPT India stats (#1 globally, 7x Voice surge, 1B+ images in April, 1 in 4 file analysis, 90%+ free) plus ready copy-paste prompts for interviews, PDFs, study, and coding.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/india-chatgpt-2026-free-prompts-playbook.pdf",
+    isDownload: true,
+    filename: "india-chatgpt-2026-free-prompts-playbook.pdf",
+    actionLabel: "Download Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "iphone-appstore-newyear-apk-safety-guide",
     title: "iPhone & Android Scam Shield (2027)",
     description:

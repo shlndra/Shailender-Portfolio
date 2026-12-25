@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "iphone-appstore-newyear-apk-safety-guide";
+export const DEFAULT_GUIDE_ID = "india-chatgpt-2026-free-prompts-playbook";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -98,6 +98,12 @@ export const guidesById = {
     "title": "iPhone & Android Scam Shield (2027)",
     "keyword": "safe",
     "pdfUrl": "https://shailender.live/resources/iphone-appstore-newyear-apk-safety-guide.pdf"
+  },
+  "india-chatgpt-2026-free-prompts-playbook": {
+    "id": "india-chatgpt-2026-free-prompts-playbook",
+    "title": "ChatGPT 2026 — India #1 Playbook",
+    "keyword": "gpt26",
+    "pdfUrl": "https://shailender.live/resources/india-chatgpt-2026-free-prompts-playbook.pdf"
   }
 };
 
