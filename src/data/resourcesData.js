@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "starlink-india-price-truth-and-jio-airtel-guide",
+    title: "Starlink India — Price Leak Truth",
+    description:
+      "Colorful 2-page visual guide unpacking Starlink India's leaked ₹8,600/mo & ₹34,000 kit listing (clarified as dummy test data by VP Lauren Dreyer), comparing satellite vs JioFiber/AirFiber & Airtel Xstream, Jio/Airtel partnerships, FAQs, and clickable official links.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/starlink-india-price-truth-and-jio-airtel-guide.pdf",
+    isDownload: true,
+    filename: "starlink-india-price-truth-and-jio-airtel-guide.pdf",
+    actionLabel: "Download Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "dec31-2026-india-deadlines-checklist",
     title: "Dec 31, 2026 — Save ₹5,075 Checklist",
     description:

@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "dec31-2026-india-deadlines-checklist";
+export const DEFAULT_GUIDE_ID = "starlink-india-price-truth-and-jio-airtel-guide";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -110,6 +110,12 @@ export const guidesById = {
     "title": "Dec 31, 2026 — Save ₹5,075 Checklist",
     "keyword": "dec31",
     "pdfUrl": "https://shailender.live/resources/dec31-2026-india-deadlines-checklist.pdf"
+  },
+  "starlink-india-price-truth-and-jio-airtel-guide": {
+    "id": "starlink-india-price-truth-and-jio-airtel-guide",
+    "title": "Starlink India — Price Leak Truth",
+    "keyword": "star",
+    "pdfUrl": "https://shailender.live/resources/starlink-india-price-truth-and-jio-airtel-guide.pdf"
   }
 };
 
