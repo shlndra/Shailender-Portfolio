@@ -129,5 +129,6 @@ export const mediaToGuideId = {
   "18001211775067681": "swiggy-zomato-hidden-fees-checklist",
   "18511328593101036": "india-jan1-2027-phone-bank-rules-guide",
   "17999758539027124": "iphone-appstore-newyear-apk-safety-guide",
-  "18069730004717312": "india-chatgpt-2026-free-prompts-playbook"
+  "18069730004717312": "india-chatgpt-2026-free-prompts-playbook",
+  "18118544954333806": "dec31-2026-india-deadlines-checklist"
 };
