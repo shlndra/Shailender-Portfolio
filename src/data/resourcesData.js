@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "job-hunter-platforms-and-10-hr-email-kit",
+    title: "Job Hunter Playbook — 10 Apps + HR Kit",
+    description:
+      "Colorful 2-page visual job hunting playbook covering all 10 top Indian job platforms (Naukri, LinkedIn, Indeed, Foundit, Instahyre, Cutshort, Wellfound, Internshala, Apna, Glassdoor), city-wise direct search links for 6 hubs, ethical 5-minute blueprint to find 10 verified HR emails in your city, anti-scam rules, verified corporate career portals, and 2 copy-paste cold email templates.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/job-hunter-platforms-and-10-hr-email-kit.pdf",
+    isDownload: true,
+    filename: "job-hunter-platforms-and-10-hr-email-kit.pdf",
+    actionLabel: "Download Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "starlink-india-price-truth-and-jio-airtel-guide",
     title: "Starlink India — Price Leak Truth",
     description:

@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "starlink-india-price-truth-and-jio-airtel-guide";
+export const DEFAULT_GUIDE_ID = "job-hunter-platforms-and-10-hr-email-kit";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -116,6 +116,12 @@ export const guidesById = {
     "title": "Starlink India — Price Leak Truth",
     "keyword": "star",
     "pdfUrl": "https://shailender.live/resources/starlink-india-price-truth-and-jio-airtel-guide.pdf"
+  },
+  "job-hunter-platforms-and-10-hr-email-kit": {
+    "id": "job-hunter-platforms-and-10-hr-email-kit",
+    "title": "Job Hunter Playbook — 10 Apps + HR Kit",
+    "keyword": "email",
+    "pdfUrl": "https://shailender.live/resources/job-hunter-platforms-and-10-hr-email-kit.pdf"
   }
 };
 
