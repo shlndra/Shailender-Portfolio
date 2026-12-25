@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "india-jan1-2027-phone-bank-rules-guide";
+export const DEFAULT_GUIDE_ID = "iphone-appstore-newyear-apk-safety-guide";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -92,6 +92,12 @@ export const guidesById = {
     "title": "Jan 1, 2027 — 3 New Phone & Bank Rules",
     "keyword": "jan1",
     "pdfUrl": "https://shailender.live/resources/india-jan1-2027-phone-bank-rules-guide.pdf"
+  },
+  "iphone-appstore-newyear-apk-safety-guide": {
+    "id": "iphone-appstore-newyear-apk-safety-guide",
+    "title": "iPhone & Android Scam Shield (2027)",
+    "keyword": "safe",
+    "pdfUrl": "https://shailender.live/resources/iphone-appstore-newyear-apk-safety-guide.pdf"
   }
 };
 

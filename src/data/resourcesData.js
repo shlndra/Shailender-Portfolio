@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "iphone-appstore-newyear-apk-safety-guide",
+    title: "iPhone & Android Scam Shield (2027)",
+    description:
+      "Attractive 2-page visual phone safety playbook covering MHA I4C's December 2026 iPhone App Store dual-identity warning, ₹133 Cr fake APK crackdown stats, New Year greeting APK defense, 10-second WhatsApp AI Scam Alert setup, emergency 1930 checklist, and clickable official links.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/iphone-appstore-newyear-apk-safety-guide.pdf",
+    isDownload: true,
+    filename: "iphone-appstore-newyear-apk-safety-guide.pdf",
+    actionLabel: "Download Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "india-jan1-2027-phone-bank-rules-guide",
     title: "Jan 1, 2027 — 3 New Phone & Bank Rules",
     description:
