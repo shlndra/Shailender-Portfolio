@@ -108,5 +108,6 @@ export const mediaToGuideId = {
   "18219983059368966": "opus-5-5-vs-5-6-comparison-guide",
   "18014323668007186": "gemini-connected-apps-india-guide",
   "18139380535755370": "upi-dec31-cap-and-scam-safety-guide",
-  "18001211775067681": "swiggy-zomato-hidden-fees-checklist"
+  "18001211775067681": "swiggy-zomato-hidden-fees-checklist",
+  "18511328593101036": "india-jan1-2027-phone-bank-rules-guide"
 };
