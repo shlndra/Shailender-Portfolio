@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "dec31-2026-india-deadlines-checklist",
+    title: "Dec 31, 2026 — Save ₹5,075 Checklist",
+    description:
+      "Colorful 2-page visual checklist covering India's December 31, 2026 deadlines: UIDAI Aadhaar App free email update (save ₹75), belated/revised ITR AY 2026–27 (avoid ₹1,000–₹5,000 fee), PAN-Aadhaar link status check, fee comparison bar chart, FAQs, and clickable official links.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/dec31-2026-india-deadlines-checklist.pdf",
+    isDownload: true,
+    filename: "dec31-2026-india-deadlines-checklist.pdf",
+    actionLabel: "Download Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "india-chatgpt-2026-free-prompts-playbook",
     title: "ChatGPT 2026 — India #1 Playbook",
     description:

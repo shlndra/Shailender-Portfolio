@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "india-chatgpt-2026-free-prompts-playbook";
+export const DEFAULT_GUIDE_ID = "dec31-2026-india-deadlines-checklist";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -104,6 +104,12 @@ export const guidesById = {
     "title": "ChatGPT 2026 — India #1 Playbook",
     "keyword": "gpt26",
     "pdfUrl": "https://shailender.live/resources/india-chatgpt-2026-free-prompts-playbook.pdf"
+  },
+  "dec31-2026-india-deadlines-checklist": {
+    "id": "dec31-2026-india-deadlines-checklist",
+    "title": "Dec 31, 2026 — Save ₹5,075 Checklist",
+    "keyword": "dec31",
+    "pdfUrl": "https://shailender.live/resources/dec31-2026-india-deadlines-checklist.pdf"
   }
 };
 
