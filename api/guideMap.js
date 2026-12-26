@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "job-hunter-platforms-and-10-hr-email-kit";
+export const DEFAULT_GUIDE_ID = "india-upi-for-messaging-whatsapp-arattai-guide";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -122,6 +122,12 @@ export const guidesById = {
     "title": "Job Hunter Playbook — 10 Apps + HR Kit",
     "keyword": "email",
     "pdfUrl": "https://shailender.live/resources/job-hunter-platforms-and-10-hr-email-kit.pdf"
+  },
+  "india-upi-for-messaging-whatsapp-arattai-guide": {
+    "id": "india-upi-for-messaging-whatsapp-arattai-guide",
+    "title": "UPI for Messaging — Draft Explained",
+    "keyword": "chat",
+    "pdfUrl": "https://shailender.live/resources/india-upi-for-messaging-whatsapp-arattai-guide.pdf"
   }
 };
 

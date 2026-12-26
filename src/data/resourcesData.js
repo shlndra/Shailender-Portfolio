@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "india-upi-for-messaging-whatsapp-arattai-guide",
+    title: "UPI for Messaging — Draft Explained",
+    description:
+      "Colorful 2-page visual explainer unpacking MeitY's Dec 24, 2026 2,140-page Online Safety Consultation Paper proposing 'UPI for Messaging' cross-app interoperability (WhatsApp, Zoho Arattai, Telegram, Signal), the E2EE privacy debate, Jan 31, 2027 public feedback deadline, copy-paste MyGov template, and clickable official links.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/india-upi-for-messaging-whatsapp-arattai-guide.pdf",
+    isDownload: true,
+    filename: "india-upi-for-messaging-whatsapp-arattai-guide.pdf",
+    actionLabel: "Download Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "job-hunter-platforms-and-10-hr-email-kit",
     title: "Job Hunter Playbook — 10 Apps + HR Kit",
     description:
