@@ -35,7 +35,15 @@ function generateLocalResponse(query) {
 3. House Price Prediction Engine: Multivariate hedonic regression model on 10K+ records with 15% accuracy gain.
 4. Employee Turnover Risk Model: Decision Tree classifier identifying workforce attrition drivers with 85%+ accuracy.
 5. Social Media Sentiment Analysis: NLP token classification pipeline for automated polarity triage.
-6. 3D Chess AI: Minimax engine with alpha-beta pruning running client-side.`;
+6. 3D Chess AI: Minimax engine with alpha-beta pruning running client-side.
+
+Newest AI and full-stack builds (December 2026):
+7. patchscope: GitHub audit agent that finds defects and proposes patches.
+8. ask-mcp: MCP server giving AI clients grounded, cited answers.
+9. rainy-evals: 50-question evaluation suite for RAG chatbots.
+10. tiny-rag: RAG pipeline built from scratch in TypeScript.
+11. tiny-gpt: GPT Transformer built from scratch that trains in the browser.
+12. TaskFlow: Kanban task board with a React frontend and plain Java API.`;
   }
 
   if (q.includes('ai') || q.includes('ml') || q.includes('machine learning') || q.includes('model') || q.includes('nlp')) {

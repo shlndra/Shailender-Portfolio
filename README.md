@@ -23,6 +23,12 @@ This portfolio showcases the full spectrum of Shailender's work, experience, tec
   - **Future Intern** — Data Science Intern (May 2025 – June 2025): Regression modeling for real estate forecasting, NLP sentiment analysis on social media, and data visualization.
   - **Prodigy InfoTech** — Data Science Intern (June 2025 – July 2025): Exploratory Data Analysis (EDA), predictive machine learning models, and dynamic visual dashboards.
 - **Featured Projects**:
+  - **patchscope** — GitHub repository audit agent with patch proposals and SARIF export.
+  - **ask-mcp** — Model Context Protocol server for grounded, cited answers.
+  - **rainy-evals** — 50-question evaluation suite for RAG chatbots.
+  - **tiny-rag** — Retrieval-augmented generation pipeline from scratch in TypeScript.
+  - **tiny-gpt** — Minimal GPT Transformer that trains in the browser.
+  - **TaskFlow** — Kanban task board with React and a zero-dependency Java API.
   - **The Verdict** — India's First AI-Powered Courtroom Simulator for the New Criminal Law Era (React 19, Tailwind v4, Heuristic Judge, Speech-to-Text).
   - **Chess-AI** — Intelligent Chess Engine with Minimax and Alpha-Beta Pruning.
   - **AI Conversational ChatBot** — Hugging Face Pretrained Transformers with Python Flask backend.

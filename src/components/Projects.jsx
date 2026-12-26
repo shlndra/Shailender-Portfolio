@@ -1,12 +1,13 @@
 import React, { useState, useMemo } from 'react';
 import { useTheme, Section } from '../App';
 import { projectsData } from '../data/portfolioData';
-import { ExternalLink, Scale, Gamepad2, MessageSquareCode, Navigation, ShoppingBag, Brain, Sparkles, Info } from 'lucide-react';
+import { ExternalLink, Scale, Gamepad2, MessageSquareCode, Navigation, ShoppingBag, Brain, Sparkles, Info, ShieldCheck, Plug, ClipboardCheck, Search, SquareKanban } from 'lucide-react';
 import { Github } from './Icons';
 import ProjectDetailModal from './ProjectDetailModal';
 
 const iconMap = {
   Scale, Gamepad2, MessageSquareCode, Navigation, ShoppingBag, Brain,
+  ShieldCheck, Plug, ClipboardCheck, Search, SquareKanban,
 };
 
 export default function Projects() {
