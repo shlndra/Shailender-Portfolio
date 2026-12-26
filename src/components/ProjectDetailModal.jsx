@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { X, ExternalLink, Code2, Server, CheckCircle2, AlertCircle, Sparkles, Layers } from 'lucide-react';
 import { Github } from './Icons';
 
@@ -17,7 +18,8 @@ export default function ProjectDetailModal({ project, onClose, darkMode = true }
 
   if (!project) return null;
 
-  return (
+  // Render on <body>: the section's translate would otherwise anchor this fixed overlay to the section
+  return createPortal(
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/80 backdrop-blur-md transition-all">
       <div
         className={`relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-3xl border p-6 sm:p-8 shadow-2xl transition-colors ${
@@ -175,6 +177,7 @@ export default function ProjectDetailModal({ project, onClose, darkMode = true }
           </div>
         </div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { createPortal } from 'react-dom';
 import { useTheme, Section } from '../App';
 import { certificatesData, personalInfo } from '../data/portfolioData';
 import { Award, ExternalLink, Calendar, CheckCircle, Sparkles, X, ZoomIn, ShieldCheck } from 'lucide-react';
@@ -146,7 +147,7 @@ export default function Certificates() {
         </div>
 
         {/* Modal Lightbox */}
-        {selectedCert && (
+        {selectedCert && createPortal(
           <div 
             className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md animate-fade-in"
             onClick={() => setSelectedCert(null)}
@@ -212,7 +213,8 @@ export default function Certificates() {
                 </div>
               </div>
             </div>
-          </div>
+          </div>,
+          document.body
         )}
       </div>
     </Section>
