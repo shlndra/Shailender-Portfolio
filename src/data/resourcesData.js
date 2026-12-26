@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "india-no1-ai-hub-free-skills-playbook",
+    title: "India #1 AI Hub — ₹0 Skills Playbook",
+    description:
+      "Colorful 2-page visual playbook breaking down CBRE's December 2026 report crowning India #1 in global AI talent (729,100 professionals, beating US & China), Bengaluru's 1.7x lead over Silicon Valley at ~1/6th average pay, 6 free certified AI learning platforms, GCC hub table, and copy-paste global pitch templates.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/india-no1-ai-hub-free-skills-playbook.pdf",
+    isDownload: true,
+    filename: "india-no1-ai-hub-free-skills-playbook.pdf",
+    actionLabel: "Download Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "india-upi-for-messaging-whatsapp-arattai-guide",
     title: "UPI for Messaging — Draft Explained",
     description:

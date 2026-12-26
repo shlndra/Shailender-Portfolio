@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "india-upi-for-messaging-whatsapp-arattai-guide";
+export const DEFAULT_GUIDE_ID = "india-no1-ai-hub-free-skills-playbook";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -128,6 +128,12 @@ export const guidesById = {
     "title": "UPI for Messaging — Draft Explained",
     "keyword": "chat",
     "pdfUrl": "https://shailender.live/resources/india-upi-for-messaging-whatsapp-arattai-guide.pdf"
+  },
+  "india-no1-ai-hub-free-skills-playbook": {
+    "id": "india-no1-ai-hub-free-skills-playbook",
+    "title": "India #1 AI Hub — ₹0 Skills Playbook",
+    "keyword": "hub",
+    "pdfUrl": "https://shailender.live/resources/india-no1-ai-hub-free-skills-playbook.pdf"
   }
 };
 
