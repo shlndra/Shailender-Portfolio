@@ -22,7 +22,9 @@ export default function DeveloperTerminal() {
   const inputRef = useRef(null);
 
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({ behavior: 'smooth' });
+    // Scroll only the terminal output box, never the page
+    const output = bottomRef.current?.parentElement;
+    output?.scrollTo({ top: output.scrollHeight, behavior: 'smooth' });
   }, [history]);
 
   const executeCommand = (cmdStr) => {
