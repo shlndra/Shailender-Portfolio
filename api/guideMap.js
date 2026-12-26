@@ -157,5 +157,6 @@ export const mediaToGuideId = {
   "18118544954333806": "dec31-2026-india-deadlines-checklist",
   "18100771739169667": "starlink-india-price-truth-and-jio-airtel-guide",
   "18125922647065886": "job-hunter-platforms-and-10-hr-email-kit",
-  "18175167595526158": "india-upi-for-messaging-whatsapp-arattai-guide"
+  "18175167595526158": "india-upi-for-messaging-whatsapp-arattai-guide",
+  "18018902822996842": "india-no1-ai-hub-free-skills-playbook"
 };
