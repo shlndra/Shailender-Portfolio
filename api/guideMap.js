@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "pm-security-spg-to-ai-data-guard-guide";
+export const DEFAULT_GUIDE_ID = "up-pharmacy-fsda-website-qr-compliance-guide";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -140,6 +140,12 @@ export const guidesById = {
     "title": "SPG-Style AI Data Shield Playbook",
     "keyword": "guard",
     "pdfUrl": "https://shailender.live/resources/pm-security-spg-to-ai-data-guard-guide.pdf"
+  },
+  "up-pharmacy-fsda-website-qr-compliance-guide": {
+    "id": "up-pharmacy-fsda-website-qr-compliance-guide",
+    "title": "UP Pharmacy Website & QR Rule Guide",
+    "keyword": "med",
+    "pdfUrl": "https://shailender.live/resources/up-pharmacy-fsda-website-qr-compliance-guide.pdf"
   }
 };
 

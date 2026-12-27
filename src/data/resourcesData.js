@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "up-pharmacy-fsda-website-qr-compliance-guide",
+    title: "UP Pharmacy Website & QR Rule Guide",
+    description:
+      "Scannable 2-page visual compliance checklist for Uttar Pradesh pharmacy, medical store, and chemist owners covering UP FSDA Circular FSDA/OC/2026-27/3208 (login-free public website, Form 20/21, pharmacist photo & UPPC reg, weekly stock list, counter QR standee), extra hospital PTR/PTC disclosure rules, core Drugs Rules (10/15 sq m, 5-yr retention, Schedule H1 3-yr log), national CCTV draft G.S.R. 791(E), official portals, and budget custom website contact.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/up-pharmacy-fsda-website-qr-compliance-guide.pdf",
+    isDownload: true,
+    filename: "up-pharmacy-fsda-website-qr-compliance-guide.pdf",
+    actionLabel: "Download Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "pm-security-spg-to-ai-data-guard-guide",
     title: "SPG-Style AI Data Shield Playbook",
     description:
