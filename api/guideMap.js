@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "india-no1-ai-hub-free-skills-playbook";
+export const DEFAULT_GUIDE_ID = "pm-security-spg-to-ai-data-guard-guide";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -134,6 +134,12 @@ export const guidesById = {
     "title": "India #1 AI Hub — ₹0 Skills Playbook",
     "keyword": "hub",
     "pdfUrl": "https://shailender.live/resources/india-no1-ai-hub-free-skills-playbook.pdf"
+  },
+  "pm-security-spg-to-ai-data-guard-guide": {
+    "id": "pm-security-spg-to-ai-data-guard-guide",
+    "title": "SPG-Style AI Data Shield Playbook",
+    "keyword": "guard",
+    "pdfUrl": "https://shailender.live/resources/pm-security-spg-to-ai-data-guard-guide.pdf"
   }
 };
 

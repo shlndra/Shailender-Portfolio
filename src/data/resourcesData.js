@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "pm-security-spg-to-ai-data-guard-guide",
+    title: "SPG-Style AI Data Shield Playbook",
+    description:
+      "Colorful 2-page visual explainer mapping India's publicly documented PM/SPG multi-layer security model (SPG Act 1988, Advance Security Liaison, concentric cordons, jammers, decoys) directly onto personal online data security using free AI tools, passkeys, phishing prompts, backups, and official India cyber helplines (1930, cybercrime.gov.in, CERT-In).",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/pm-security-spg-to-ai-data-guard-guide.pdf",
+    isDownload: true,
+    filename: "pm-security-spg-to-ai-data-guard-guide.pdf",
+    actionLabel: "Download Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "india-no1-ai-hub-free-skills-playbook",
     title: "India #1 AI Hub — ₹0 Skills Playbook",
     description:
