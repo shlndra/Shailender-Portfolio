@@ -171,5 +171,6 @@ export const mediaToGuideId = {
   "18125922647065886": "job-hunter-platforms-and-10-hr-email-kit",
   "18175167595526158": "india-upi-for-messaging-whatsapp-arattai-guide",
   "18018902822996842": "india-no1-ai-hub-free-skills-playbook",
-  "17912225436673646": "pm-security-spg-to-ai-data-guard-guide"
+  "17912225436673646": "pm-security-spg-to-ai-data-guard-guide",
+  "18405700408207979": "up-pharmacy-fsda-website-qr-compliance-guide"
 };
