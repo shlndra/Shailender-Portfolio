@@ -48,7 +48,7 @@ Newest AI and full-stack builds (December 2026):
 
   if (q.includes('ai') || q.includes('ml') || q.includes('machine learning') || q.includes('model') || q.includes('nlp')) {
     return `Shailender specializes in AI/ML pipelines and agent architectures:
-• Data Science Internships at Prodigy InfoTech & Future Intern: Improved house price regression accuracy by 15% on 10K+ records and analyzed 1K+ social media posts with NLP.
+• Data Science Internships at Prodigy InfoTech & Future Interns: Improved house price regression accuracy by 15% on 10K+ records and analyzed 1K+ social media posts with NLP.
 • Memory Agent: Deployed an automated invoice extraction microservice using Flask, SQLite, and confidence-calibrated decision logic.
 • NVIDIA Certified: Completed 'AI for All: From Basics to GenAI Practice' with NVIDIA Academy.
 • ISRO/IIRS Grade A+ Merit: Space technology applications for disaster risk reduction and telemetry.`;
@@ -74,7 +74,7 @@ Newest AI and full-stack builds (December 2026):
 You can reach out directly via:
 • Email: reachoutshailender@gmail.com
 • Phone: +91 76786 64379
-• LinkedIn: linkedin.com/in/shailender-18a18528a
+• LinkedIn: ${personalInfo.socials.linkedin}
 • Location: Gurgaon, Delhi NCR (Open to relocation)`;
   }
 

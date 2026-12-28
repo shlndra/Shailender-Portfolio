@@ -20,7 +20,7 @@ This portfolio showcases the full spectrum of Shailender's work, experience, tec
   - JavaScript & React (88% - ES6+, React Hooks, Asynchronous Programming)
   - Backend & Cloud (75% - RESTful APIs, SQL, Firebase, AWS)
 - **Work Experience**:
-  - **Future Intern** — Data Science Intern (May 2025 – June 2025): Regression modeling for real estate forecasting, NLP sentiment analysis on social media, and data visualization.
+  - **Future Interns** — Data Science Intern (May 2025 – June 2025): Regression modeling for real estate forecasting, NLP sentiment analysis on social media, and data visualization.
   - **Prodigy InfoTech** — Data Science Intern (June 2025 – July 2025): Exploratory Data Analysis (EDA), predictive machine learning models, and dynamic visual dashboards.
 - **Featured Projects**:
   - **patchscope** — GitHub repository audit agent with patch proposals and SARIF export.

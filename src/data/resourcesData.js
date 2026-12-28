@@ -403,7 +403,7 @@ export const resourcesData = [
     actionLabel: "Download PDF",
     icon: "file-text",
     featured: true,
-    dateAdded: "Updated Nov 2026",
+    dateAdded: "Updated Dec 2026",
   },
   {
     id: "certificates-drive",
