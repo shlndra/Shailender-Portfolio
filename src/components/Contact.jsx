@@ -63,22 +63,21 @@ export default function Contact() {
         <div className="text-center mb-16">
           {/* Personal Avatar */}
           <div className="relative inline-block mx-auto mb-6 group">
-            <div className="absolute -inset-1 bg-gradient-to-r from-violet-600 to-cyan-500 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse" />
             <img
               src={personalInfo.avatarHero}
               alt={personalInfo.fullName}
-              className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-full object-cover object-top ring-4 ring-violet-500/40 shadow-xl transition-transform duration-500 group-hover:scale-105"
+              className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-full object-cover object-top ring-2 ring-ink-400/40 transition-transform duration-500 group-hover:scale-105"
             />
           </div>
-          <p className="text-sm font-semibold tracking-widest uppercase mb-3 text-violet-500 flex items-center justify-center gap-1.5">
+          <p className="text-sm font-semibold tracking-widest uppercase mb-3 text-quiet flex items-center justify-center gap-1.5">
             <Sparkles size={16} />
             Let's Start a Conversation
           </p>
-          <h2 className={`text-3xl md:text-5xl font-black mb-4 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-            Get In <span className="gradient-text">Touch</span>
+          <h2 className={`text-3xl md:text-5xl font-black mb-4 ${darkMode ? 'text-white' : 'text-ink-900'}`}>
+            Get In Touch
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-violet-500 to-cyan-500 mx-auto rounded-full mb-6" />
-          <p className={`max-w-xl mx-auto text-base ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
+          <div className="w-12 h-[3px] bg-signal mx-auto rounded-full mb-6" />
+          <p className={`max-w-xl mx-auto text-base ${darkMode ? 'text-ink-400' : 'text-ink-600'}`}>
             Whether you are a recruiter looking for an AI & Full-Stack engineer, an engineering leader hiring for technical roles, or a fellow builder wanting to collaborate, my inbox is always open.
           </p>
         </div>
@@ -92,22 +91,22 @@ export default function Contact() {
                 key={label}
                 {...(href ? { href, target: href.startsWith('mailto') || href.startsWith('tel') ? undefined : '_blank', rel: 'noopener noreferrer' } : {})}
                 className={`group p-6 rounded-2xl text-center card-hover border flex flex-col justify-between transition-colors ${
-                  darkMode ? 'border-white/10 bg-[#111827]' : 'border-slate-200 bg-white shadow-lg'
+                  darkMode ? 'border-white/10 bg-ink-850' : 'border-ink-200 bg-white shadow-lg'
                 }`}
               >
                 <div>
-                  <div className={`inline-flex p-4 rounded-2xl mb-4 bg-gradient-to-br from-violet-500/20 to-cyan-500/20 group-hover:scale-110 transition-transform duration-300`}>
-                    <Icon size={24} className="text-violet-400" />
+                  <div className={`inline-flex p-4 rounded-2xl mb-4 bg-brand/10 group-hover:scale-110 transition-transform duration-300`}>
+                    <Icon size={24} className="text-brand" />
                   </div>
-                  <p className={`text-xs font-semibold uppercase tracking-wider mb-1 ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>
+                  <p className={`text-xs font-semibold uppercase tracking-wider mb-1 ${darkMode ? 'text-ink-400' : 'text-ink-500'}`}>
                     {label}
                   </p>
-                  <p className={`text-sm md:text-base font-bold mb-2 break-all ${darkMode ? 'text-white' : 'text-slate-900'}`}>
+                  <p className={`text-sm md:text-base font-bold mb-2 break-all ${darkMode ? 'text-white' : 'text-ink-900'}`}>
                     {value}
                   </p>
                 </div>
                 
-                <span className={`text-xs font-medium inline-block mt-3 ${darkMode ? 'text-violet-400' : 'text-violet-600'}`}>
+                <span className={`text-xs font-medium inline-block mt-3 ${darkMode ? 'text-brand' : 'text-brand'}`}>
                   {action} →
                 </span>
               </Component>
@@ -120,28 +119,27 @@ export default function Contact() {
           <a
             href={`mailto:${personalInfo.email}`}
             onClick={handleEmailClick}
-            className="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-violet-600 to-cyan-600 text-white font-bold text-base magnetic-btn shadow-lg shadow-violet-500/25 overflow-hidden"
+            className="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full bg-cta hover:bg-cta-hover text-white font-bold text-base magnetic-btn overflow-hidden"
           >
             <span className="relative z-10 flex items-center gap-2">
               <Send size={18} />
               Compose Email
             </span>
-            <div className="absolute inset-0 bg-gradient-to-r from-violet-500 to-cyan-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
           </a>
 
           <button
             onClick={handleCopyEmail}
             className={`inline-flex items-center gap-2 px-6 py-4 rounded-full font-semibold text-base border transition-all magnetic-btn ${
               copied
-                ? 'border-emerald-500 bg-emerald-500/10 text-emerald-400'
+                ? 'border-emerald-500 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400'
                 : darkMode
-                  ? 'border-white/10 bg-white/5 hover:bg-white/10 text-slate-200'
-                  : 'border-black/10 bg-black/5 hover:bg-black/10 text-slate-800'
+                  ? 'border-white/10 bg-white/5 hover:bg-white/10 text-ink-200'
+                  : 'border-black/10 bg-black/5 hover:bg-black/10 text-ink-800'
             }`}
           >
             {copied ? (
               <>
-                <Check size={18} className="text-emerald-400" />
+                <Check size={18} className="text-emerald-600 dark:text-emerald-400" />
                 <span>Email Copied!</span>
               </>
             ) : (
@@ -164,14 +162,14 @@ export default function Contact() {
               aria-label={label}
               className={`flex items-center gap-3 px-5 py-3 rounded-xl border transition-all duration-300 magnetic-btn ${
                 darkMode 
-                  ? 'glass border-white/5 hover:border-violet-500/40 text-slate-300 hover:text-white' 
-                  : 'glass-light border-black/5 hover:border-violet-500/40 text-slate-700 hover:text-slate-900'
+                  ? 'panel border-white/5 hover:border-brand/40 text-ink-300 hover:text-white' 
+                  : 'panel-light border-black/5 hover:border-brand/40 text-ink-700 hover:text-ink-900'
               }`}
             >
-              <Icon size={20} className="text-violet-400" />
+              <Icon size={20} className="text-brand" />
               <div className="text-left">
                 <p className="text-xs font-bold leading-tight">{label}</p>
-                <p className={`text-xs ${darkMode ? 'text-slate-500' : 'text-slate-400'}`}>{username}</p>
+                <p className={`text-xs ${darkMode ? 'text-ink-400' : 'text-ink-500'}`}>{username}</p>
               </div>
             </a>
           ))}

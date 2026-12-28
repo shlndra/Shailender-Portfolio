@@ -19,14 +19,14 @@ export default function Footer({ onOpenLinks }) {
   };
 
   return (
-    <footer className={`relative ${darkMode ? 'bg-[#080B12]' : 'bg-white'}`}>
-      {/* Top gradient line */}
-      <div className="h-px bg-gradient-to-r from-transparent via-[#6366F1]/50 to-transparent" />
+    <footer className={`relative ${darkMode ? 'bg-ink-900' : 'bg-white'}`}>
+      {/* Top line */}
+      <div className="h-px bg-ink-400/25" />
 
       <div className="max-w-6xl mx-auto px-6 py-8">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
           {/* Copyright */}
-          <p className={`text-xs ${darkMode ? 'text-slate-500' : 'text-slate-500'}`}>
+          <p className={`text-xs ${darkMode ? 'text-ink-400' : 'text-ink-500'}`}>
             © {new Date().getFullYear()} {personalInfo.fullName}. All rights reserved.
           </p>
 
@@ -36,8 +36,8 @@ export default function Footer({ onOpenLinks }) {
               onClick={handleOpenLinks}
               className={`text-xs font-semibold px-3 py-1.5 rounded-full border transition-all ${
                 darkMode
-                  ? 'border-white/10 text-[#38BDF8] hover:bg-white/5'
-                  : 'border-slate-200 text-indigo-600 hover:bg-indigo-50'
+                  ? 'border-white/10 text-brand hover:bg-white/5'
+                  : 'border-ink-200 text-brand hover:bg-ink-100'
               }`}
             >
               Resources & Links
@@ -57,8 +57,8 @@ export default function Footer({ onOpenLinks }) {
                   aria-label={label}
                   className={`p-2 rounded-full transition-all duration-300 ${
                     darkMode 
-                      ? 'text-slate-500 hover:text-violet-400 hover:bg-white/5' 
-                      : 'text-slate-400 hover:text-violet-600 hover:bg-black/5'
+                      ? 'text-ink-400 hover:text-brand hover:bg-white/5' 
+                      : 'text-ink-500 hover:text-brand hover:bg-black/5'
                   }`}
                 >
                   <Icon size={18} />
@@ -71,8 +71,8 @@ export default function Footer({ onOpenLinks }) {
               onClick={scrollToTop}
               className={`p-2.5 rounded-full transition-all duration-300 magnetic-btn ${
                 darkMode 
-                  ? 'bg-white/5 hover:bg-violet-500/20 text-slate-400 hover:text-violet-400' 
-                  : 'bg-black/5 hover:bg-violet-500/10 text-slate-600 hover:text-violet-600'
+                  ? 'bg-white/5 hover:bg-brand/20 text-ink-400 hover:text-brand' 
+                  : 'bg-black/5 hover:bg-brand/10 text-ink-600 hover:text-brand'
               }`}
               aria-label="Back to top"
             >

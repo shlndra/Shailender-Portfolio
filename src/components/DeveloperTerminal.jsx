@@ -185,30 +185,30 @@ export default function DeveloperTerminal() {
       <div className="max-w-4xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-12">
-          <p className="text-sm font-semibold tracking-widest uppercase mb-3 text-[#38BDF8] flex items-center justify-center gap-1.5">
+          <p className="text-sm font-semibold tracking-widest uppercase mb-3 text-quiet flex items-center justify-center gap-1.5">
             <TerminalIcon size={16} />
             Command Line Interface
           </p>
-          <h2 className={`text-3xl md:text-5xl font-black mb-4 ${darkMode ? 'text-[#F8FAFC]' : 'text-slate-900'}`}>
-            Interactive <span className="gradient-text">Developer Terminal</span>
+          <h2 className={`text-3xl md:text-5xl font-black mb-4 ${darkMode ? 'text-ink-50' : 'text-ink-900'}`}>
+            Interactive Developer Terminal
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-[#6366F1] to-[#38BDF8] mx-auto rounded-full mb-4" />
-          <p className={`max-w-xl mx-auto text-sm md:text-base ${darkMode ? 'text-[#94A3B8]' : 'text-slate-600'}`}>
+          <div className="w-12 h-[3px] bg-signal mx-auto rounded-full mb-4" />
+          <p className={`max-w-xl mx-auto text-sm md:text-base ${darkMode ? 'text-ink-400' : 'text-ink-600'}`}>
             Inspect my engineering skills, career experience, and academic record through an interactive terminal session.
           </p>
         </div>
 
         {/* Quick Command Chips */}
         <div className="flex flex-wrap items-center justify-center gap-2 mb-6">
-          <span className={`text-xs font-semibold mr-2 ${darkMode ? 'text-[#94A3B8]' : 'text-slate-500'}`}>Quick Run:</span>
+          <span className={`text-xs font-semibold mr-2 ${darkMode ? 'text-ink-400' : 'text-ink-500'}`}>Quick Run:</span>
           {COMMANDS.filter((c) => c !== 'clear').map((cmd) => (
             <button
               key={cmd}
               onClick={() => executeCommand(cmd)}
               className={`px-3 py-1 rounded-lg text-xs font-mono font-medium border transition-all ${
                 darkMode
-                  ? 'bg-[#111827] text-[#38BDF8] border-white/10 hover:border-[#38BDF8]/50 hover:bg-[#38BDF8]/10'
-                  : 'bg-white text-indigo-600 border-slate-200 hover:border-indigo-400 hover:bg-indigo-50 shadow-sm'
+                  ? 'bg-ink-850 text-brand border-white/10 hover:border-brand/50 hover:bg-brand/10'
+                  : 'bg-white text-brand border-ink-200 hover:border-brand hover:bg-ink-100 shadow-sm'
               }`}
             >
               {cmd}
@@ -216,21 +216,21 @@ export default function DeveloperTerminal() {
           ))}
           <button
             onClick={() => executeCommand('clear')}
-            className="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-red-500/10 text-red-500 border border-red-500/20 hover:bg-red-500/20 transition-all"
+            className="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-red-500/10 text-red-700 dark:text-red-400 border border-red-500/20 hover:bg-red-500/20 transition-all"
           >
             clear
           </button>
         </div>
 
         {/* Terminal Window */}
-        <div className="rounded-2xl overflow-hidden border border-white/10 bg-[#080B12] shadow-2xl shadow-black/80 font-mono text-xs sm:text-sm">
+        <div className="dark rounded-2xl overflow-hidden border border-white/10 bg-ink-900 shadow-xl shadow-black/20 font-mono text-xs sm:text-sm">
           {/* macOS Title Bar */}
-          <div className="px-4 py-3 bg-[#111827] border-b border-white/10 flex items-center justify-between">
+          <div className="px-4 py-3 bg-ink-850 border-b border-white/10 flex items-center justify-between">
             <div className="flex items-center gap-2">
               <span className="w-3 h-3 rounded-full bg-rose-500 inline-block opacity-80" />
               <span className="w-3 h-3 rounded-full bg-amber-500 inline-block opacity-80" />
               <span className="w-3 h-3 rounded-full bg-emerald-500 inline-block opacity-80" />
-              <span className="ml-3 text-xs text-[#94A3B8] font-medium hidden sm:inline">
+              <span className="ml-3 text-xs text-ink-400 font-medium hidden sm:inline">
                 shailender@portfolio: ~ (zsh)
               </span>
             </div>
@@ -238,7 +238,7 @@ export default function DeveloperTerminal() {
             <div className="flex items-center gap-2">
               <button
                 onClick={handleCopyTerminal}
-                className="p-1 rounded text-[#94A3B8] hover:text-white transition-colors"
+                className="p-1 rounded text-ink-400 hover:text-white transition-colors"
                 title="Copy terminal log"
               >
                 {isCopied ? <Check size={14} className="text-emerald-400" /> : <Copy size={14} />}
@@ -248,25 +248,25 @@ export default function DeveloperTerminal() {
 
           {/* Terminal Screen Body */}
           <div
-            className="p-5 sm:p-6 min-h-[320px] max-h-[460px] overflow-y-auto space-y-3 cursor-text text-[#F8FAFC]"
+            className="p-5 sm:p-6 min-h-[320px] max-h-[460px] overflow-y-auto space-y-3 cursor-text text-ink-50"
             onClick={() => inputRef.current?.focus()}
           >
             {history.map((item, idx) => (
               <div key={idx}>
                 {item.type === 'system' && (
-                  <pre className="text-[#38BDF8] whitespace-pre-wrap leading-relaxed">
+                  <pre className="text-brand whitespace-pre-wrap leading-relaxed">
                     {item.text}
                   </pre>
                 )}
                 {item.type === 'input' && (
-                  <div className="flex items-center gap-2 text-[#F8FAFC]">
+                  <div className="flex items-center gap-2 text-ink-50">
                     <span className="text-emerald-400 font-bold">➜</span>
-                    <span className="text-[#818CF8] font-semibold">~</span>
+                    <span className="text-brand font-semibold">~</span>
                     <span className="font-bold">{item.text}</span>
                   </div>
                 )}
                 {item.type === 'output' && (
-                  <pre className="text-[#94A3B8] whitespace-pre-wrap leading-relaxed pl-4 border-l border-white/10 my-1">
+                  <pre className="text-ink-400 whitespace-pre-wrap leading-relaxed pl-4 border-l border-white/10 my-1">
                     {item.text}
                   </pre>
                 )}
@@ -274,9 +274,9 @@ export default function DeveloperTerminal() {
             ))}
 
             {/* Prompt Input Line */}
-            <div className="flex items-center gap-2 pt-2 text-[#F8FAFC]">
+            <div className="flex items-center gap-2 pt-2 text-ink-50">
               <span className="text-emerald-400 font-bold">➜</span>
-              <span className="text-[#818CF8] font-semibold">~</span>
+              <span className="text-brand font-semibold">~</span>
               <input
                 ref={inputRef}
                 type="text"
@@ -284,13 +284,13 @@ export default function DeveloperTerminal() {
                 onChange={(e) => setInput(e.target.value)}
                 onKeyDown={handleKeyDown}
                 placeholder="type a command (e.g. help, skills)..."
-                className="flex-1 bg-transparent outline-none text-[#F8FAFC] font-mono text-xs sm:text-sm placeholder:text-[#94A3B8]/50"
+                className="flex-1 bg-transparent outline-none text-ink-50 font-mono text-xs sm:text-sm placeholder:text-ink-400/50"
                 autoComplete="off"
                 spellCheck="false"
               />
               <button
                 onClick={() => executeCommand(input)}
-                className="p-1 rounded bg-white/5 hover:bg-white/10 text-[#94A3B8] hover:text-white sm:hidden"
+                className="p-1 rounded bg-white/5 hover:bg-white/10 text-ink-400 hover:text-white sm:hidden"
                 aria-label="Send command"
               >
                 <CornerDownLeft size={14} />
@@ -301,7 +301,7 @@ export default function DeveloperTerminal() {
           </div>
 
           {/* Footer Bar */}
-          <div className="px-4 py-2 bg-[#111827]/60 border-t border-white/5 text-[11px] text-[#94A3B8] flex items-center justify-between">
+          <div className="px-4 py-2 bg-ink-850/60 border-t border-white/5 text-[11px] text-ink-400 flex items-center justify-between">
             <span>Press Tab for auto-completion • ↑/↓ for command history</span>
             <span className="hidden sm:inline">UTF-8</span>
           </div>

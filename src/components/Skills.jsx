@@ -15,16 +15,16 @@ export default function Skills() {
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <p className="text-sm font-semibold tracking-widest uppercase mb-3 text-violet-500">
+          <p className="text-sm font-semibold tracking-widest uppercase mb-3 text-quiet">
             Technical Skills
           </p>
-          <h2 className={`text-3xl md:text-5xl font-black mb-4 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-            What I <span className="gradient-text">Build With</span>
+          <h2 className={`text-3xl md:text-5xl font-black mb-4 ${darkMode ? 'text-white' : 'text-ink-900'}`}>
+            What I Build With
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-violet-500 to-cyan-500 mx-auto rounded-full mb-6" />
+          <div className="w-12 h-[3px] bg-signal mx-auto rounded-full mb-6" />
           <div className="max-w-2xl mx-auto space-y-2">
             {skillsData.overview.map((line, i) => (
-              <p key={i} className={`text-sm md:text-base ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
+              <p key={i} className={`text-sm md:text-base ${darkMode ? 'text-ink-400' : 'text-ink-600'}`}>
                 {line}
               </p>
             ))}
@@ -41,10 +41,10 @@ export default function Skills() {
                 onClick={() => setActiveTab(i)}
                 className={`flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold transition-all duration-300 magnetic-btn ${
                   activeTab === i
-                    ? 'bg-gradient-to-r from-[#6366F1] to-[#38BDF8] text-white shadow-lg shadow-[#6366F1]/25'
+                    ? 'bg-cta hover:bg-cta-hover text-white'
                     : darkMode
-                      ? 'bg-[#111827] text-[#94A3B8] border border-white/5 hover:border-white/20 hover:text-white'
-                      : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 hover:text-slate-900 shadow-sm'
+                      ? 'bg-ink-850 text-ink-400 border border-white/5 hover:border-white/20 hover:text-white'
+                      : 'bg-white text-ink-700 border border-ink-200 hover:bg-ink-50 hover:text-ink-900 shadow-sm'
                 }`}
               >
                 <Icon size={16} />
@@ -56,9 +56,9 @@ export default function Skills() {
 
         {/* Active Category Skills */}
         <div ref={ref} className={`rounded-2xl p-8 mb-16 border transition-colors ${
-          darkMode ? 'bg-[#111827] border-white/10' : 'bg-white border-slate-200 shadow-xl'
+          darkMode ? 'bg-ink-850 border-white/10' : 'bg-white border-ink-200 shadow-xl'
         }`}>
-          <p className={`text-sm mb-8 ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
+          <p className={`text-sm mb-8 ${darkMode ? 'text-ink-400' : 'text-ink-600'}`}>
             {skillsData.categories[activeTab].description}
           </p>
           
@@ -67,16 +67,16 @@ export default function Skills() {
               <div key={skill.name + activeTab} className="group">
                 <div className="flex items-center justify-between mb-2">
                   <div className="flex items-center gap-3">
-                    <span className={`text-sm font-semibold ${darkMode ? 'text-slate-200' : 'text-slate-800'}`}>
+                    <span className={`text-sm font-semibold ${darkMode ? 'text-ink-200' : 'text-ink-800'}`}>
                       {skill.name}
                     </span>
                     <span className={`text-xs px-2.5 py-0.5 rounded-full font-medium ${
-                      darkMode ? 'bg-white/5 text-slate-400' : 'bg-black/5 text-slate-600'
+                      darkMode ? 'bg-white/5 text-ink-400' : 'bg-black/5 text-ink-600'
                     }`}>
                       {skill.tag}
                     </span>
                   </div>
-                  <span className={`text-sm font-bold ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>
+                  <span className={`text-sm font-bold ${darkMode ? 'text-ink-300' : 'text-ink-700'}`}>
                     {skill.level}%
                   </span>
                 </div>
@@ -88,7 +88,7 @@ export default function Skills() {
                     className="h-full rounded-full transition-all duration-1000 ease-out"
                     style={{
                       width: isVisible ? `${skill.level}%` : '0%',
-                      background: `linear-gradient(90deg, ${skill.color}, ${skill.color}88)`,
+                      background: 'var(--brand)',
                       transitionDelay: `${i * 150}ms`,
                     }}
                   />
@@ -100,20 +100,20 @@ export default function Skills() {
 
         {/* Stack Highlights */}
         <div>
-          <h3 className={`text-xl font-bold mb-8 text-center ${darkMode ? 'text-white' : 'text-slate-900'}`}>
+          <h3 className={`text-xl font-bold mb-8 text-center ${darkMode ? 'text-white' : 'text-ink-900'}`}>
             Core Stack Proficiency
           </h3>
           <div className="grid md:grid-cols-2 gap-5">
             {skillsData.stackHighlights.map((stack, i) => (
               <div
                 key={i}
-                className={`group p-6 rounded-xl card-hover ${darkMode ? 'glass' : 'glass-light'}`}
+                className={`group p-6 rounded-xl card-hover ${darkMode ? 'panel' : 'panel-light'}`}
               >
                 <div className="flex items-center justify-between mb-3">
-                  <span className={`text-sm font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>
+                  <span className={`text-sm font-bold ${darkMode ? 'text-white' : 'text-ink-900'}`}>
                     {stack.stack}
                   </span>
-                  <span className="text-sm font-bold" style={{ color: stack.color }}>
+                  <span className="text-sm font-bold text-brand">
                     {stack.percentage}
                   </span>
                 </div>
@@ -125,7 +125,7 @@ export default function Skills() {
                     className="h-full rounded-full transition-all duration-1000 ease-out"
                     style={{
                       width: isVisible ? stack.percentage : '0%',
-                      background: stack.color,
+                      background: 'var(--brand)',
                       transitionDelay: `${i * 100}ms`,
                     }}
                   />
@@ -137,8 +137,8 @@ export default function Skills() {
                       key={j}
                       className={`text-xs px-2.5 py-1 rounded-full ${
                         darkMode 
-                          ? 'bg-white/5 text-slate-400' 
-                          : 'bg-black/5 text-slate-600'
+                          ? 'bg-white/5 text-ink-400' 
+                          : 'bg-black/5 text-ink-600'
                       }`}
                     >
                       {topic}
