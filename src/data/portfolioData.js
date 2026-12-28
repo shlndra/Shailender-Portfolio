@@ -126,7 +126,7 @@ export const experienceData = [
     role: "Founder & Technical Lead",
     company: "Velrix Core",
     website: "https://velrixcore.com",
-    period: "2024 – Present",
+    period: "2026 – Present",
     location: "Gurgaon, Delhi NCR",
     logo: "/images/velrixCoreLogo.png",
     type: "Founder & Leadership",
@@ -408,8 +408,8 @@ export const projectsData = [
     fallbackIcon: "Gamepad2",
     category: "AI & Games",
     technologies: ["JavaScript", "Minimax Algorithm", "Alpha-Beta Pruning", "HTML5 Canvas", "Game Theory"],
-    demoUrl: "https://shlndra.github.io/chess-ai/",
-    githubUrl: "https://github.com/shlndra/chess-ai",
+    demoUrl: "",
+    githubUrl: "",
     featured: false,
     stats: "Alpha-Beta Pruning • Client-Side Minimax"
   },
@@ -489,17 +489,17 @@ export const projectsData = [
     id: "memory-agent",
     title: "Memory Agent — AI Invoice Automation",
     tagline: "Intelligent Invoice Extraction & Contextual Deduplication",
-    description: "A memory-driven AI agent engineered with Flask and SQLite for intelligent invoice extraction and contextual deduplication. Implements confidence-based decision logic with selective auto-fill.",
+    description: "A memory-driven AI agent built with Node.js, TypeScript and SQLite for intelligent invoice extraction and contextual deduplication. Implements confidence-based decision logic with selective auto-fill.",
     problem: "Repetitive invoice processing leads to severe data entry errors and undetected duplicate vendor payments.",
     solution: "Engineered contextual memory engine that correlates incoming documents with historic database records, triggering high-confidence auto-reconciliation.",
-    architecture: "Flask microservice, SQLite persistent store, heuristic confidence weighting algorithm.",
+    architecture: "Node.js and Express API in TypeScript, SQLite persistent store, heuristic confidence weighting algorithm.",
     contribution: "Architected the confidence scoring mechanism and designed the REST endpoints.",
     image: "/images/Flask-chatbot.png",
     fallbackIcon: "Brain",
     category: "NLP & AI",
-    technologies: ["Flask", "SQLite", "Python", "AI Agents", "Automated Deduplication", "Confidence Logic"],
+    technologies: ["Node.js", "TypeScript", "Express", "SQLite", "AI Agents", "Confidence Logic"],
     demoUrl: "",
-    githubUrl: "https://github.com/shlndra",
+    githubUrl: "https://github.com/shlndra/memory-agent",
     featured: false,
     stats: "Deployed AI Agent • High Confidence Deduplication"
   },
@@ -517,7 +517,7 @@ export const projectsData = [
     category: "AI & LawTech",
     technologies: ["React 19", "Vite", "Tailwind CSS", "Heuristic AI Engine", "Web Speech API", "Citation Safeguard"],
     demoUrl: "https://the-verdict-eta.vercel.app",
-    githubUrl: "https://github.com/shlndra/Courtroom_Simulator",
+    githubUrl: "",
     featured: false,
     stats: "Live Demo • Zero-API-Key Architecture"
   }
@@ -540,7 +540,7 @@ export const currentlyBuildingData = [
     status: "Prototyping",
     progress: 80,
     description: "Integrating open local LLMs for OCR field correction, line-item tax reconciliation, and multi-currency vendor validation.",
-    techStack: ["Python", "Flask", "SQLite", "Transformer OCR"]
+    techStack: ["Node.js", "TypeScript", "SQLite", "Transformer OCR"]
   },
   {
     id: "realtime-sync-engine",
