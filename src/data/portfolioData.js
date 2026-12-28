@@ -14,7 +14,7 @@ export const personalInfo = {
     "Full Stack Developer",
     "Forward Deployed Engineer"
   ],
-  bio: "Final-year B.Tech CSE (AI & ML) student at Sushant University (Expected 2027) and Founder & Technical Lead of Velrix Core, a GST-registered & MSME-certified e-commerce brand. Led a 15-member team driving INR 2,00,000+ peak monthly revenue via full-stack engineering and data-driven marketing (2.34× ROAS). Completed Data Science internships at Prodigy InfoTech and Future Intern, applying Python, Machine Learning regression, NLP, and intelligent AI agents. Passionate about architecting scalable systems and deploying practical AI solutions.",
+  bio: "Final-year B.Tech CSE (AI & ML) student at Sushant University (Expected 2027) and Founder & Technical Lead of Velrix Core, a GST-registered & MSME-certified e-commerce brand. Led a 15-member team driving INR 2,00,000+ peak monthly revenue via full-stack engineering and data-driven marketing (2.34× ROAS). Completed Data Science internships at Prodigy InfoTech and Future Interns, applying Python, Machine Learning regression, NLP, and intelligent AI agents. Passionate about architecting scalable systems and deploying practical AI solutions.",
   shortBio: "Final-year B.Tech CSE (AI & ML) student at Sushant University and Founder/Developer at Velrix Core. Experienced in AI/ML pipelines, full-stack systems, and production software engineering.",
   location: "Gurgaon, Delhi NCR",
   email: "reachoutshailender@gmail.com",
@@ -26,7 +26,7 @@ export const personalInfo = {
   certificatesUrl: "https://drive.google.com/drive/folders/1X9_riu_DRJz2M8WQvcGbVJbUFPYy5GcS",
   socials: {
     github: "https://github.com/shlndra",
-    linkedin: "https://www.linkedin.com/in/shailender-18a18528a/",
+    linkedin: "https://www.linkedin.com/in/shailender-%E2%80%8E-18a18528a",
     email: "mailto:reachoutshailender@gmail.com"
   },
   stats: [
@@ -155,7 +155,7 @@ export const experienceData = [
   },
   {
     role: "Data Science Intern",
-    company: "Future Intern",
+    company: "Future Interns",
     period: "April 2025 – May 2025",
     location: "Remote",
     logo: "/images/FutureIntern.jpg",
@@ -349,7 +349,7 @@ export const projectsData = [
     problem: "Real estate valuations suffer from high variance when ignoring multi-collinearity and geographical decay variables in property data.",
     solution: "Applied log transforms, one-hot encoding, and gradient-boosted decision trees to eliminate skewness and accurately predict home valuations.",
     architecture: "Python pipeline with Pandas/NumPy preprocessing, Scikit-Learn regression models, cross-validated with RMSE and R² metrics.",
-    contribution: "Executed EDA, created correlation matrices, evaluated feature importance, and developed the inference model during Future Intern internship.",
+    contribution: "Executed EDA, created correlation matrices, evaluated feature importance, and developed the inference model during Future Interns internship.",
     image: "/images/developerActivity.svg",
     fallbackIcon: "Brain",
     category: "Machine Learning",

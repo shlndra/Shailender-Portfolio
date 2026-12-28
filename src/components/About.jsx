@@ -38,7 +38,7 @@ const recruiterHighlights = [
   },
   {
     title: 'Dual Data Science Internships',
-    desc: 'Completed internships at Prodigy Infotech & Future Intern; reduced manual reporting effort by 40% and improved house price prediction accuracy by 15%.'
+    desc: 'Completed internships at Prodigy Infotech & Future Interns; reduced manual reporting effort by 40% and improved house price prediction accuracy by 15%.'
   },
   {
     title: 'Full-Stack & Systems Architecture',
