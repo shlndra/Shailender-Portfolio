@@ -1,5 +1,83 @@
 @import "tailwindcss";
 
+/* The dark: utilities follow the site's own theme switch, not the device setting. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  Colour system. Change a value here and the whole site follows.
+  - ink:    charcoal greys for pages, cards, lines and text
+  - brand:  navy, used for links, icons and anything interactive
+  - cta:    filled buttons
+  - signal: the red from the Velrix Core logo, only for small markers
+*/
+@theme {
+  --color-ink-50: #F6F7F8;
+  --color-ink-100: #ECEEF0;
+  --color-ink-200: #DADDE1;
+  --color-ink-300: #C3C7CC;
+  --color-ink-400: #A0A6AE;
+  --color-ink-500: #666D77;
+  --color-ink-600: #4F5660;
+  --color-ink-700: #3F454D;
+  --color-ink-800: #2E3238;
+  --color-ink-850: #25282D;
+  --color-ink-900: #1C1E22;
+  --color-ink-950: #141619;
+
+  --color-signal: #F36154;
+
+  /* Status colours, softened to sit with the greys */
+  --color-emerald-50: #EFF6F2;
+  --color-emerald-200: #C6DFD1;
+  --color-emerald-300: #A3D0B7;
+  --color-emerald-400: #7CC29B;
+  --color-emerald-500: #3F9A6C;
+  --color-emerald-600: #2A724E;
+  --color-emerald-700: #27664A;
+  --color-red-50: #FAF2F1;
+  --color-red-200: #EBC9C5;
+  --color-red-300: #E6AFA9;
+  --color-red-400: #E0897F;
+  --color-red-500: #C9574C;
+  --color-red-600: #AB443A;
+  --color-red-700: #8C352D;
+  --color-rose-50: #FAF2F1;
+  --color-rose-200: #EBC9C5;
+  --color-rose-300: #E6AFA9;
+  --color-rose-400: #E0897F;
+  --color-rose-500: #C9574C;
+  --color-rose-600: #AB443A;
+  --color-rose-700: #8C352D;
+  --color-amber-50: #F8F5EE;
+  --color-amber-200: #E3D6BA;
+  --color-amber-300: #D9C393;
+  --color-amber-400: #CDAE72;
+  --color-amber-500: #B08D4C;
+  --color-amber-600: #87692F;
+  --color-amber-700: #6B5324;
+}
+
+:root {
+  --brand: #2C4270;
+  --quiet: #5C636D;
+  --cta: #22304F;
+  --cta-hover: #2F4169;
+}
+
+.dark {
+  --brand: #AEBFD8;
+  --quiet: #A0A6AE;
+  --cta: #44597F;
+  --cta-hover: #526993;
+}
+
+@theme inline {
+  --color-brand: var(--brand);
+  --color-quiet: var(--quiet);
+  --color-cta: var(--cta);
+  --color-cta-hover: var(--cta-hover);
+}
+
 @layer base {
   :root {
     --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
@@ -11,104 +89,42 @@
     overflow-x: hidden;
   }
 
+  ::selection {
+    background: color-mix(in srgb, var(--brand) 35%, transparent);
+  }
+
   code, pre {
     font-family: var(--font-mono);
   }
 }
 
-/* Premium scrollbar */
+/* Scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #080B12;
+  background: var(--color-ink-900);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #6366F1, #38BDF8);
+  background: var(--color-ink-500);
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #818CF8, #0ea5e9);
+  background: var(--color-ink-400);
 }
 
-/* Animated gradient text */
-.gradient-text {
-  background: linear-gradient(135deg, #6366F1, #38BDF8, #818CF8);
-  background-size: 200% 200%;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  animation: gradient-shift 4s ease infinite;
-}
-
-@keyframes gradient-shift {
-  0%, 100% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-}
-
-/* Glow effects */
-.glow-violet {
-  box-shadow: 0 0 60px -15px rgba(124, 58, 237, 0.4);
-}
-
-.glow-cyan {
-  box-shadow: 0 0 60px -15px rgba(6, 182, 212, 0.4);
-}
-
-/* Glass morphism & card surfaces */
-.glass {
-  background: rgba(17, 24, 39, 0.75);
-  backdrop-filter: blur(16px) saturate(180%);
-  -webkit-backdrop-filter: blur(16px) saturate(180%);
+/* Card surfaces */
+.panel {
+  background: var(--color-ink-850);
   border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.card-surface {
-  background-color: #111827;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.glass-light {
-  background: rgba(255, 255, 255, 0.8);
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
-  border: 1px solid rgba(0, 0, 0, 0.06);
-}
-
-/* Dot grid background */
-.dot-grid {
-  background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
-  background-size: 24px 24px;
-}
-
-.dot-grid-light {
-  background-image: radial-gradient(rgba(0, 0, 0, 0.07) 1px, transparent 1px);
-  background-size: 24px 24px;
-}
-
-/* Floating animation */
-@keyframes float {
-  0%, 100% { transform: translateY(0px) rotate(0deg); }
-  33% { transform: translateY(-10px) rotate(1deg); }
-  66% { transform: translateY(5px) rotate(-1deg); }
-}
-
-.animate-float {
-  animation: float 6s ease-in-out infinite;
-}
-
-/* Pulse glow ring */
-@keyframes pulse-ring {
-  0% { transform: scale(0.9); opacity: 0.7; }
-  50% { transform: scale(1.1); opacity: 0.3; }
-  100% { transform: scale(0.9); opacity: 0.7; }
-}
-
-.animate-pulse-ring {
-  animation: pulse-ring 3s ease-in-out infinite;
+.panel-light {
+  background: #ffffff;
+  border: 1px solid var(--color-ink-200);
 }
 
 /* Fade in up animation */
@@ -141,48 +157,6 @@
 
 .animate-slide-in-left {
   animation: slideInLeft 0.7s ease-out forwards;
-}
-
-/* Gradient border */
-.gradient-border {
-  position: relative;
-}
-
-.gradient-border::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  padding: 1px;
-  background: linear-gradient(135deg, #7c3aed, #06b6d4);
-  -webkit-mask: 
-    linear-gradient(#fff 0 0) content-box, 
-    linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  pointer-events: none;
-}
-
-/* Noise texture overlay */
-.noise-overlay::after {
-  content: '';
-  position: fixed;
-  inset: 0;
-  opacity: 0.015;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-  pointer-events: none;
-  z-index: 50;
-}
-
-/* Typewriter cursor */
-@keyframes blink-cursor {
-  from, to { border-color: transparent; }
-  50% { border-color: #7c3aed; }
-}
-
-.typewriter-cursor {
-  border-right: 2px solid #7c3aed;
-  animation: blink-cursor 0.8s step-end infinite;
 }
 
 /* Card hover lift */

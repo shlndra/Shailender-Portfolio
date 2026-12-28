@@ -12,21 +12,19 @@ export default function Education() {
       <div className="max-w-5xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <p className="text-sm font-semibold tracking-widest uppercase mb-3 text-violet-500">
+          <p className="text-sm font-semibold tracking-widest uppercase mb-3 text-quiet">
             Education
           </p>
-          <h2 className={`text-3xl md:text-5xl font-black mb-4 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-            My Academic <span className="gradient-text">Journey</span>
+          <h2 className={`text-3xl md:text-5xl font-black mb-4 ${darkMode ? 'text-white' : 'text-ink-900'}`}>
+            My Academic Journey
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-violet-500 to-cyan-500 mx-auto rounded-full" />
+          <div className="w-12 h-[3px] bg-signal mx-auto rounded-full" />
         </div>
 
         {educationData.map((edu, i) => (
           <div key={i} className={`relative rounded-2xl overflow-hidden border transition-colors ${
-            darkMode ? 'bg-[#111827] border-white/10' : 'bg-white border-slate-200 shadow-xl'
+            darkMode ? 'bg-ink-850 border-white/10' : 'bg-white border-ink-200 shadow-xl'
           }`}>
-            {/* Top gradient */}
-            <div className="h-1.5 bg-gradient-to-r from-[#6366F1] via-[#38BDF8] to-[#818CF8]" />
             
             <div className="p-8 md:p-10">
               {/* Header */}
@@ -40,7 +38,7 @@ export default function Education() {
 
                 <div className="flex-1">
                   <div className="flex flex-wrap items-center gap-3 mb-2">
-                    <h3 className={`text-xl md:text-2xl font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>
+                    <h3 className={`text-xl md:text-2xl font-bold ${darkMode ? 'text-white' : 'text-ink-900'}`}>
                       {edu.institution}
                     </h3>
                     <span className={`text-xs px-3 py-1 rounded-full font-semibold ${
@@ -53,18 +51,18 @@ export default function Education() {
                   </div>
 
                   <p className={`text-base font-semibold mb-1 ${
-                    darkMode ? 'text-violet-400' : 'text-violet-600'
+                    darkMode ? 'text-brand' : 'text-brand'
                   }`}>
                     {edu.degree}
                   </p>
                   <p className={`text-sm font-medium mb-3 ${
-                    darkMode ? 'text-cyan-400' : 'text-cyan-600'
+                    darkMode ? 'text-brand' : 'text-brand'
                   }`}>
                     Specialization: {edu.specialization}
                   </p>
 
                   <div className={`flex flex-wrap items-center gap-4 text-sm ${
-                    darkMode ? 'text-slate-400' : 'text-slate-600'
+                    darkMode ? 'text-ink-400' : 'text-ink-600'
                   }`}>
                     <span className="flex items-center gap-1.5">
                       <Calendar size={14} />
@@ -80,7 +78,7 @@ export default function Education() {
 
               {/* Description */}
               <p className={`text-sm leading-relaxed mb-8 ${
-                darkMode ? 'text-slate-300' : 'text-slate-700'
+                darkMode ? 'text-ink-300' : 'text-ink-700'
               }`}>
                 {edu.description}
               </p>
@@ -88,9 +86,9 @@ export default function Education() {
               {/* Achievements */}
               <div className="mb-8">
                 <h4 className={`flex items-center gap-2 text-base font-bold mb-4 ${
-                  darkMode ? 'text-white' : 'text-slate-900'
+                  darkMode ? 'text-white' : 'text-ink-900'
                 }`}>
-                  <Award size={18} className="text-violet-500" />
+                  <Award size={18} className="text-brand" />
                   Key Achievements
                 </h4>
                 <div className="space-y-3">
@@ -98,13 +96,13 @@ export default function Education() {
                     <div key={j} className={`flex items-start gap-3 p-4 rounded-xl ${
                       darkMode ? 'bg-white/3 hover:bg-white/5' : 'bg-black/3 hover:bg-black/5'
                     } transition-colors duration-300`}>
-                      <div className="mt-0.5 w-5 h-5 rounded-full bg-gradient-to-br from-violet-500 to-cyan-500 flex items-center justify-center flex-shrink-0">
+                      <div className="mt-0.5 w-5 h-5 rounded-full bg-cta flex items-center justify-center flex-shrink-0">
                         <svg className="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
                           <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                         </svg>
                       </div>
                       <span className={`text-sm leading-relaxed ${
-                        darkMode ? 'text-slate-300' : 'text-slate-700'
+                        darkMode ? 'text-ink-300' : 'text-ink-700'
                       }`}>
                         {achievement}
                       </span>
@@ -118,7 +116,7 @@ export default function Education() {
                 <button
                   onClick={() => setShowCoursework(!showCoursework)}
                   className={`flex items-center gap-2 text-sm font-semibold mb-4 transition-colors duration-300 ${
-                    darkMode ? 'text-violet-400 hover:text-violet-300' : 'text-violet-600 hover:text-violet-700'
+                    darkMode ? 'text-brand hover:text-brand' : 'text-brand hover:text-brand'
                   }`}
                 >
                   <BookOpen size={16} />
@@ -135,8 +133,8 @@ export default function Education() {
                         key={j}
                         className={`text-sm px-4 py-2 rounded-xl font-medium ${
                           darkMode 
-                            ? 'bg-violet-500/10 text-violet-300 border border-violet-500/15' 
-                            : 'bg-violet-500/10 text-violet-700 border border-violet-500/15'
+                            ? 'bg-brand/10 text-brand border border-brand/15' 
+                            : 'bg-brand/10 text-brand border border-brand/15'
                         }`}
                       >
                         {course}
@@ -150,18 +148,18 @@ export default function Education() {
               {personalInfo.certificatesUrl && (
                 <div className={`mt-10 p-6 rounded-2xl border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 ${
                   darkMode 
-                    ? 'bg-gradient-to-r from-violet-950/40 via-slate-900/40 to-cyan-950/40 border-violet-500/20' 
-                    : 'bg-gradient-to-r from-violet-50/80 via-white to-cyan-50/80 border-violet-500/20'
+                    ? 'bg-ink-900 border-white/10' 
+                    : 'bg-ink-50 border-ink-200'
                 }`}>
                   <div className="flex items-center gap-3.5">
-                    <div className="p-3 rounded-xl bg-gradient-to-br from-violet-600 to-cyan-600 text-white shadow-md shadow-violet-500/20 flex-shrink-0">
+                    <div className="p-3 rounded-xl bg-cta text-white flex-shrink-0">
                       <Award size={22} />
                     </div>
                     <div>
-                      <h4 className={`text-base font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>
+                      <h4 className={`text-base font-bold ${darkMode ? 'text-white' : 'text-ink-900'}`}>
                         Verified Certificates & Credentials
                       </h4>
-                      <p className={`text-xs mt-0.5 ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
+                      <p className={`text-xs mt-0.5 ${darkMode ? 'text-ink-400' : 'text-ink-600'}`}>
                         Access verified certifications, course completions, and hackathon recognitions hosted on Google Drive.
                       </p>
                     </div>
@@ -171,7 +169,7 @@ export default function Education() {
                     href={personalInfo.certificatesUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs md:text-sm text-white bg-gradient-to-r from-violet-600 to-cyan-600 hover:from-violet-500 hover:to-cyan-500 shadow-md shadow-violet-500/20 transition-all magnetic-btn flex-shrink-0"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs md:text-sm text-white bg-cta hover:bg-cta-hover transition-all magnetic-btn flex-shrink-0"
                   >
                     <span>View All Certificates</span>
                     <ExternalLink size={14} />

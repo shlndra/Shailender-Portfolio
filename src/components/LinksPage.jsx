@@ -96,8 +96,8 @@ export default function LinksPage({ onOpenHome }) {
             onClick={handleHomeClick}
             className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold border transition-all ${
               darkMode
-                ? 'bg-[#111827]/90 border-white/10 text-[#F8FAFC] hover:border-[#6366F1]/50 hover:bg-[#111827]'
-                : 'bg-white border-slate-200 text-slate-800 hover:border-indigo-400 shadow-sm'
+                ? 'bg-ink-850/90 border-white/10 text-ink-50 hover:border-brand/50 hover:bg-ink-850'
+                : 'bg-white border-ink-200 text-ink-800 hover:border-brand shadow-sm'
             }`}
           >
             <ArrowLeft size={14} />
@@ -110,10 +110,10 @@ export default function LinksPage({ onOpenHome }) {
               onClick={handleShareBio}
               className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold border transition-all cursor-pointer ${
                 copiedId === 'bio-page'
-                  ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-500'
+                  ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400'
                   : darkMode
-                    ? 'bg-[#111827]/90 border-white/10 text-[#94A3B8] hover:text-white hover:border-white/20'
-                    : 'bg-white border-slate-200 text-slate-700 hover:text-slate-900 shadow-sm'
+                    ? 'bg-ink-850/90 border-white/10 text-ink-400 hover:text-white hover:border-white/20'
+                    : 'bg-white border-ink-200 text-ink-700 hover:text-ink-900 shadow-sm'
               }`}
               aria-label="Share bio page link"
             >
@@ -126,8 +126,8 @@ export default function LinksPage({ onOpenHome }) {
               onClick={() => setDarkMode(!darkMode)}
               className={`p-2 rounded-full border transition-all cursor-pointer ${
                 darkMode
-                  ? 'bg-[#111827]/90 border-white/10 text-yellow-400 hover:bg-white/10'
-                  : 'bg-white border-slate-200 text-indigo-600 hover:bg-slate-50 shadow-sm'
+                  ? 'bg-ink-850/90 border-white/10 text-ink-300 hover:text-white hover:bg-white/10'
+                  : 'bg-white border-ink-200 text-brand hover:bg-ink-50 shadow-sm'
               }`}
               aria-label="Toggle theme"
             >
@@ -139,8 +139,7 @@ export default function LinksPage({ onOpenHome }) {
         {/* Profile Card Header */}
         <div className="text-center mb-8">
           <div className="relative mx-auto mb-4 w-24 h-24 sm:w-28 sm:h-28">
-            <div className="absolute -inset-1 bg-gradient-to-r from-[#6366F1] to-[#38BDF8] rounded-full blur-md opacity-70" />
-            <div className="relative w-full h-full rounded-full overflow-hidden p-1 bg-gradient-to-tr from-[#6366F1] via-[#38BDF8] to-[#818CF8] shadow-xl">
+            <div className="relative w-full h-full rounded-full overflow-hidden p-[3px] bg-ink-400/40">
               <img
                 src={personalInfo.avatarHero}
                 alt={personalInfo.fullName}
@@ -151,7 +150,7 @@ export default function LinksPage({ onOpenHome }) {
 
           <h1
             className={`text-2xl sm:text-3xl font-black tracking-tight mb-1.5 ${
-              darkMode ? 'text-[#F8FAFC]' : 'text-slate-900'
+              darkMode ? 'text-ink-50' : 'text-ink-900'
             }`}
           >
             {personalInfo.fullName}
@@ -159,7 +158,7 @@ export default function LinksPage({ onOpenHome }) {
 
           <p
             className={`text-xs sm:text-sm font-semibold mb-2 ${
-              darkMode ? 'text-[#38BDF8]' : 'text-indigo-600'
+              darkMode ? 'text-brand' : 'text-brand'
             }`}
           >
             {resourcesMeta.bioTagline}
@@ -167,7 +166,7 @@ export default function LinksPage({ onOpenHome }) {
 
           <p
             className={`max-w-md mx-auto text-xs sm:text-sm leading-relaxed mb-4 ${
-              darkMode ? 'text-[#94A3B8]' : 'text-slate-600'
+              darkMode ? 'text-ink-400' : 'text-ink-600'
             }`}
           >
             {resourcesMeta.bioDescription}
@@ -200,8 +199,8 @@ export default function LinksPage({ onOpenHome }) {
                 aria-label={label}
                 className={`p-2.5 rounded-full border transition-all magnetic-btn ${
                   darkMode
-                    ? 'bg-[#111827] hover:bg-[#6366F1]/20 text-[#94A3B8] hover:text-[#F8FAFC] border-white/10'
-                    : 'bg-white hover:bg-indigo-50 text-slate-600 hover:text-indigo-600 border-slate-200 shadow-sm'
+                    ? 'bg-ink-850 hover:bg-brand/20 text-ink-400 hover:text-ink-50 border-white/10'
+                    : 'bg-white hover:bg-ink-100 text-ink-600 hover:text-brand border-ink-200 shadow-sm'
                 }`}
               >
                 <Icon size={18} />
@@ -216,7 +215,7 @@ export default function LinksPage({ onOpenHome }) {
             <Search
               size={15}
               className={`absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none ${
-                darkMode ? 'text-[#94A3B8]' : 'text-slate-400'
+                darkMode ? 'text-ink-400' : 'text-ink-400'
               }`}
             />
             <input
@@ -227,8 +226,8 @@ export default function LinksPage({ onOpenHome }) {
               aria-label="Search bio links and resources"
               className={`w-full pl-10 pr-9 py-2.5 rounded-xl border text-sm outline-none transition-colors ${
                 darkMode
-                  ? 'bg-[#111827] border-white/10 text-[#F8FAFC] placeholder:text-[#94A3B8]/60 focus:border-[#38BDF8]'
-                  : 'bg-white border-slate-200 text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 shadow-sm'
+                  ? 'bg-ink-850 border-white/10 text-ink-50 placeholder:text-ink-400/60 focus:border-brand'
+                  : 'bg-white border-ink-200 text-ink-900 placeholder:text-ink-400 focus:border-brand shadow-sm'
               }`}
             />
             {query && (
@@ -238,8 +237,8 @@ export default function LinksPage({ onOpenHome }) {
                 aria-label="Clear search"
                 className={`absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-md cursor-pointer ${
                   darkMode
-                    ? 'text-[#94A3B8] hover:text-white'
-                    : 'text-slate-400 hover:text-slate-700'
+                    ? 'text-ink-400 hover:text-white'
+                    : 'text-ink-400 hover:text-ink-700'
                 }`}
               >
                 <X size={14} />
@@ -255,10 +254,10 @@ export default function LinksPage({ onOpenHome }) {
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-3 py-1.5 rounded-full text-xs font-semibold transition-all cursor-pointer ${
                   selectedCategory === cat
-                    ? 'bg-gradient-to-r from-[#6366F1] to-[#38BDF8] text-white shadow-md shadow-[#6366F1]/25'
+                    ? 'bg-cta hover:bg-cta-hover text-white'
                     : darkMode
-                      ? 'bg-[#111827] text-[#94A3B8] border border-white/10 hover:text-white'
-                      : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-100'
+                      ? 'bg-ink-850 text-ink-400 border border-white/10 hover:text-white'
+                      : 'bg-white text-ink-700 border border-ink-200 hover:bg-ink-100'
                 }`}
               >
                 {cat}
@@ -281,11 +280,11 @@ export default function LinksPage({ onOpenHome }) {
                   className={`group rounded-2xl border p-3.5 sm:p-4 transition-all duration-300 hover:-translate-y-0.5 ${
                     item.featured
                       ? darkMode
-                        ? 'bg-[#111827] border-[#6366F1]/40 shadow-lg shadow-[#6366F1]/10'
-                        : 'bg-white border-indigo-200 shadow-md shadow-indigo-100'
+                        ? 'bg-ink-850 border-brand/40 shadow-lg'
+                        : 'bg-white border-ink-200 shadow-md'
                       : darkMode
-                        ? 'bg-[#111827]/95 border-white/10 hover:border-white/25'
-                        : 'bg-white border-slate-200 hover:border-indigo-300 shadow-sm'
+                        ? 'bg-ink-850/95 border-white/10 hover:border-white/25'
+                        : 'bg-white border-ink-200 hover:border-brand shadow-sm'
                   }`}
                 >
                   <div className="flex items-start gap-3">
@@ -303,10 +302,10 @@ export default function LinksPage({ onOpenHome }) {
                       <div
                         className={`p-2.5 rounded-xl flex-shrink-0 mt-0.5 ${
                           item.featured || item.isDownload
-                            ? 'bg-gradient-to-br from-[#6366F1] to-[#38BDF8] text-white shadow-sm'
+                            ? 'bg-cta hover:bg-cta-hover text-white'
                             : darkMode
-                              ? 'bg-white/5 text-[#38BDF8]'
-                              : 'bg-indigo-50 text-indigo-600'
+                              ? 'bg-white/5 text-brand'
+                              : 'bg-ink-100 text-brand'
                         }`}
                       >
                         <Icon size={18} />
@@ -317,8 +316,8 @@ export default function LinksPage({ onOpenHome }) {
                           <span
                             className={`text-sm font-bold leading-snug ${
                               darkMode
-                                ? 'text-[#F8FAFC] group-hover:text-[#38BDF8]'
-                                : 'text-slate-900 group-hover:text-indigo-600'
+                                ? 'text-ink-50 group-hover:text-brand'
+                                : 'text-ink-900 group-hover:text-brand'
                             } transition-colors`}
                           >
                             {item.title}
@@ -334,7 +333,7 @@ export default function LinksPage({ onOpenHome }) {
 
                         <p
                           className={`text-xs leading-relaxed line-clamp-2 ${
-                            darkMode ? 'text-[#94A3B8]' : 'text-slate-600'
+                            darkMode ? 'text-ink-400' : 'text-ink-600'
                           }`}
                         >
                           {item.description}
@@ -344,15 +343,15 @@ export default function LinksPage({ onOpenHome }) {
                           <span
                             className={`text-[10px] font-mono font-semibold px-2 py-0.5 rounded border ${
                               darkMode
-                                ? 'bg-white/5 text-[#38BDF8] border-white/10'
-                                : 'bg-sky-50 text-sky-700 border-sky-200'
+                                ? 'bg-white/5 text-brand border-white/10'
+                                : 'bg-ink-100 text-brand border-ink-200'
                             }`}
                           >
                             {item.type}
                           </span>
                           <span
                             className={`inline-flex items-center gap-1 text-[11px] font-semibold ${
-                              darkMode ? 'text-[#818CF8]' : 'text-indigo-600'
+                              darkMode ? 'text-brand' : 'text-brand'
                             }`}
                           >
                             {item.isDownload ? <Download size={11} /> : <ArrowUpRight size={12} />}
@@ -372,10 +371,10 @@ export default function LinksPage({ onOpenHome }) {
                         aria-label={isCopied ? 'Link copied' : `Copy link for ${item.title}`}
                         className={`p-2 rounded-xl border transition-all cursor-pointer ${
                           isCopied
-                            ? 'bg-emerald-500/10 text-emerald-500 border-emerald-500/30'
+                            ? 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/30'
                             : darkMode
-                              ? 'bg-white/5 hover:bg-white/10 text-[#94A3B8] hover:text-white border-white/10'
-                              : 'bg-slate-100 hover:bg-slate-200 text-slate-600 hover:text-slate-900 border-slate-200'
+                              ? 'bg-white/5 hover:bg-white/10 text-ink-400 hover:text-white border-white/10'
+                              : 'bg-ink-100 hover:bg-ink-200 text-ink-600 hover:text-ink-900 border-ink-200'
                         }`}
                       >
                         {isCopied ? <Check size={14} /> : <Copy size={14} />}
@@ -390,8 +389,8 @@ export default function LinksPage({ onOpenHome }) {
                           aria-label={item.secondaryLabel || 'Source'}
                           className={`p-2 rounded-xl border transition-all ${
                             darkMode
-                              ? 'bg-white/5 hover:bg-white/10 text-[#94A3B8] hover:text-white border-white/10'
-                              : 'bg-slate-100 hover:bg-slate-200 text-slate-600 hover:text-slate-900 border-slate-200'
+                              ? 'bg-white/5 hover:bg-white/10 text-ink-400 hover:text-white border-white/10'
+                              : 'bg-ink-100 hover:bg-ink-200 text-ink-600 hover:text-ink-900 border-ink-200'
                           }`}
                         >
                           <Github size={14} />
@@ -405,10 +404,10 @@ export default function LinksPage({ onOpenHome }) {
           ) : (
             <div
               className={`rounded-2xl border p-8 text-center ${
-                darkMode ? 'bg-[#111827] border-white/10' : 'bg-white border-slate-200'
+                darkMode ? 'bg-ink-850 border-white/10' : 'bg-white border-ink-200'
               }`}
             >
-              <p className={`text-sm mb-3 ${darkMode ? 'text-[#94A3B8]' : 'text-slate-600'}`}>
+              <p className={`text-sm mb-3 ${darkMode ? 'text-ink-400' : 'text-ink-600'}`}>
                 No resources match "{query}".
               </p>
               <button
@@ -417,7 +416,7 @@ export default function LinksPage({ onOpenHome }) {
                   setQuery('');
                   setSelectedCategory('All');
                 }}
-                className="px-4 py-2 rounded-xl text-xs font-semibold text-white bg-gradient-to-r from-[#6366F1] to-[#38BDF8] cursor-pointer"
+                className="px-4 py-2 rounded-xl text-xs font-semibold text-white bg-cta hover:bg-cta-hover cursor-pointer"
               >
                 Show All Links
               </button>
@@ -427,22 +426,22 @@ export default function LinksPage({ onOpenHome }) {
 
         {/* Footer CTA */}
         <footer className={`mt-10 pt-6 border-t text-center space-y-3 ${
-          darkMode ? 'border-white/10' : 'border-slate-200'
+          darkMode ? 'border-white/10' : 'border-ink-200'
         }`}>
           <a
             href="/"
             onClick={handleHomeClick}
             className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all ${
               darkMode
-                ? 'bg-[#111827] border-white/10 text-[#F8FAFC] hover:border-[#38BDF8]/50'
-                : 'bg-white border-slate-200 text-slate-800 hover:border-indigo-400 shadow-sm'
+                ? 'bg-ink-850 border-white/10 text-ink-50 hover:border-brand/50'
+                : 'bg-white border-ink-200 text-ink-800 hover:border-brand shadow-sm'
             }`}
           >
             <span>Explore Full Engineering Portfolio</span>
             <ArrowUpRight size={15} />
           </a>
 
-          <p className={`text-[11px] ${darkMode ? 'text-[#94A3B8]' : 'text-slate-500'}`}>
+          <p className={`text-[11px] ${darkMode ? 'text-ink-400' : 'text-ink-500'}`}>
             © {new Date().getFullYear()} {personalInfo.fullName} • {personalInfo.location}
           </p>
         </footer>

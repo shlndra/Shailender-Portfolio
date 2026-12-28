@@ -11,13 +11,13 @@ export default function Blogs() {
       <div className="max-w-5xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <p className="text-sm font-semibold tracking-widest uppercase mb-3 text-violet-500">
+          <p className="text-sm font-semibold tracking-widest uppercase mb-3 text-quiet">
             Blog & Writing
           </p>
-          <h2 className={`text-3xl md:text-5xl font-black mb-4 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-            My <span className="gradient-text">Articles</span>
+          <h2 className={`text-3xl md:text-5xl font-black mb-4 ${darkMode ? 'text-white' : 'text-ink-900'}`}>
+            My Articles
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-violet-500 to-cyan-500 mx-auto rounded-full" />
+          <div className="w-12 h-[3px] bg-signal mx-auto rounded-full" />
         </div>
 
         {/* Blog Cards */}
@@ -29,47 +29,44 @@ export default function Blogs() {
               target="_blank"
               rel="noopener noreferrer"
               className={`group relative rounded-2xl overflow-hidden card-hover ${
-                darkMode ? 'glass' : 'glass-light'
+                darkMode ? 'panel' : 'panel-light'
               }`}
             >
-              {/* Top gradient accent */}
-              <div className="h-1 bg-gradient-to-r from-violet-500 to-cyan-500 opacity-60 group-hover:opacity-100 transition-opacity" />
-              
               <div className="p-8">
                 {/* Tag & Arrow */}
                 <div className="flex items-center justify-between mb-4">
                   <span className={`text-xs font-semibold px-3 py-1 rounded-full ${
                     darkMode 
-                      ? 'bg-violet-500/15 text-violet-400' 
-                      : 'bg-violet-500/10 text-violet-600'
+                      ? 'bg-brand/15 text-brand' 
+                      : 'bg-brand/10 text-brand'
                   }`}>
                     {blog.tag}
                   </span>
                   <ArrowUpRight 
                     size={20} 
                     className={`transition-all duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 ${
-                      darkMode ? 'text-slate-500 group-hover:text-violet-400' : 'text-slate-400 group-hover:text-violet-600'
+                      darkMode ? 'text-ink-400 group-hover:text-brand' : 'text-ink-500 group-hover:text-brand'
                     }`} 
                   />
                 </div>
 
                 {/* Title */}
-                <h3 className={`text-lg font-bold mb-3 group-hover:text-violet-400 transition-colors line-clamp-2 ${
-                  darkMode ? 'text-white' : 'text-slate-900'
+                <h3 className={`text-lg font-bold mb-3 group-hover:text-brand transition-colors line-clamp-2 ${
+                  darkMode ? 'text-white' : 'text-ink-900'
                 }`}>
                   {blog.title}
                 </h3>
 
                 {/* Description */}
                 <p className={`text-sm leading-relaxed mb-5 line-clamp-3 ${
-                  darkMode ? 'text-slate-400' : 'text-slate-600'
+                  darkMode ? 'text-ink-400' : 'text-ink-600'
                 }`}>
                   {blog.description}
                 </p>
 
                 {/* Meta */}
                 <div className={`flex items-center gap-4 text-xs mb-5 ${
-                  darkMode ? 'text-slate-500' : 'text-slate-500'
+                  darkMode ? 'text-ink-400' : 'text-ink-500'
                 }`}>
                   <span className="flex items-center gap-1.5">
                     <Calendar size={12} />
@@ -87,7 +84,7 @@ export default function Blogs() {
                     <span
                       key={j}
                       className={`text-xs px-2.5 py-1 rounded-full ${
-                        darkMode ? 'bg-white/5 text-slate-400' : 'bg-black/5 text-slate-600'
+                        darkMode ? 'bg-white/5 text-ink-400' : 'bg-black/5 text-ink-600'
                       }`}
                     >
                       {topic}
@@ -106,7 +103,7 @@ export default function Blogs() {
             target="_blank"
             rel="noopener noreferrer"
             className={`inline-flex items-center gap-2 text-sm font-semibold transition-colors duration-300 magnetic-btn ${
-              darkMode ? 'text-violet-400 hover:text-violet-300' : 'text-violet-600 hover:text-violet-700'
+              darkMode ? 'text-brand hover:text-brand' : 'text-brand hover:text-brand'
             }`}
           >
             <BookOpen size={16} />

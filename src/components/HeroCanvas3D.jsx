@@ -44,7 +44,7 @@ export default function HeroCanvas3D({ darkMode = true }) {
     const geometry = new THREE.IcosahedronGeometry(1.6, 1);
     const wireframeGeometry = new THREE.WireframeGeometry(geometry);
     const lineMaterial = new THREE.LineBasicMaterial({
-      color: darkMode ? 0x6366F1 : 0x4F46E5,
+      color: darkMode ? 0x8A929C : 0x666D77,
       transparent: true,
       opacity: darkMode ? 0.35 : 0.25,
       linewidth: 1
@@ -52,10 +52,10 @@ export default function HeroCanvas3D({ darkMode = true }) {
     const wireframe = new THREE.LineSegments(wireframeGeometry, lineMaterial);
     mainGroup.add(wireframe);
 
-    // Inner glowing core (representing AI reasoning core)
+    // Inner core
     const innerGeometry = new THREE.OctahedronGeometry(0.8, 0);
     const innerMaterial = new THREE.MeshBasicMaterial({
-      color: darkMode ? 0x38BDF8 : 0x0284C7,
+      color: darkMode ? 0xAEBFD8 : 0x2C4270,
       wireframe: true,
       transparent: true,
       opacity: darkMode ? 0.6 : 0.45
@@ -69,7 +69,7 @@ export default function HeroCanvas3D({ darkMode = true }) {
     pointsGeometry.setAttribute('position', new THREE.BufferAttribute(vertices, 3));
     
     const pointsMaterial = new THREE.PointsMaterial({
-      color: darkMode ? 0x38BDF8 : 0x2563EB,
+      color: darkMode ? 0xAEBFD8 : 0x2C4270,
       size: 0.08,
       transparent: true,
       opacity: 0.85

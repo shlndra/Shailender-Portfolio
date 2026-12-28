@@ -12,20 +12,20 @@ export default function Experience() {
       <div className="max-w-5xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <p className="text-sm font-semibold tracking-widest uppercase mb-3 text-violet-500">
+          <p className="text-sm font-semibold tracking-widest uppercase mb-3 text-quiet">
             Professional Experience
           </p>
-          <h2 className={`text-3xl md:text-5xl font-black mb-4 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-            Where I've <span className="gradient-text">Worked</span>
+          <h2 className={`text-3xl md:text-5xl font-black mb-4 ${darkMode ? 'text-white' : 'text-ink-900'}`}>
+            Where I've Worked
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-violet-500 to-cyan-500 mx-auto rounded-full" />
+          <div className="w-12 h-[3px] bg-signal mx-auto rounded-full" />
         </div>
 
         {/* Timeline */}
         <div className="relative">
           {/* Timeline line */}
           <div className={`absolute left-6 md:left-8 top-0 bottom-0 w-0.5 ${
-            darkMode ? 'bg-gradient-to-b from-violet-500 via-cyan-500 to-transparent' : 'bg-gradient-to-b from-violet-400 via-cyan-400 to-transparent'
+            darkMode ? 'bg-white/10' : 'bg-ink-200'
           }`} />
 
           <div className="space-y-8">
@@ -36,24 +36,21 @@ export default function Experience() {
                   {/* Timeline dot */}
                   <div className={`absolute left-4 md:left-6 top-8 w-4 h-4 rounded-full border-2 z-10 ${
                     darkMode 
-                      ? 'bg-[#030014] border-violet-500' 
-                      : 'bg-white border-violet-500'
+                      ? 'bg-ink-900 border-brand' 
+                      : 'bg-white border-brand'
                   }`}>
-                    <div className="absolute inset-0.5 rounded-full bg-violet-500 animate-pulse-ring" />
+                    <div className="absolute inset-0.5 rounded-full bg-brand" />
                   </div>
 
                   {/* Card */}
                   <div className={`rounded-2xl overflow-hidden card-hover border transition-colors ${
-                    darkMode ? 'bg-[#111827] border-white/10' : 'bg-white border-slate-200 shadow-lg'
+                    darkMode ? 'bg-ink-850 border-white/10' : 'bg-white border-ink-200 shadow-lg'
                   }`}>
-                    {/* Header gradient */}
-                    <div className="h-1 bg-gradient-to-r from-[#6366F1] to-[#38BDF8]" />
-                    
                     <div className="p-6 md:p-8">
                       <div className="flex items-start gap-4 mb-4">
                         {/* Company Logo */}
                         <div className={`w-14 h-14 rounded-xl overflow-hidden flex-shrink-0 border ${
-                          darkMode ? 'bg-white/5 border-white/10' : 'bg-slate-50 border-slate-200'
+                          darkMode ? 'bg-white/5 border-white/10' : 'bg-ink-50 border-ink-200'
                         }`}>
                           <img src={exp.logo} alt={exp.company} className="w-full h-full object-cover" />
                         </div>
@@ -61,11 +58,11 @@ export default function Experience() {
                         <div className="flex-1">
                           <div className="flex items-center gap-2 flex-wrap">
                             <h3 className={`text-lg md:text-xl font-bold ${
-                              darkMode ? 'text-[#F8FAFC]' : 'text-slate-900'
+                              darkMode ? 'text-ink-50' : 'text-ink-900'
                             }`}>
                               {exp.role}
                             </h3>
-                            <span className="text-xs px-2.5 py-0.5 rounded-full font-semibold bg-[#6366F1]/15 text-[#818CF8] border border-[#6366F1]/25">
+                            <span className="text-xs px-2.5 py-0.5 rounded-full font-semibold bg-brand/15 text-brand border border-brand/25">
                               {exp.type}
                             </span>
                           </div>
@@ -76,7 +73,7 @@ export default function Experience() {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className={`text-base font-semibold inline-flex items-center gap-1.5 transition-colors ${
-                                  darkMode ? 'text-[#38BDF8] hover:text-[#818CF8]' : 'text-indigo-600 hover:text-indigo-800'
+                                  darkMode ? 'text-brand hover:text-brand' : 'text-brand hover:text-brand'
                                 }`}
                               >
                                 <span>{exp.company}</span>
@@ -84,21 +81,21 @@ export default function Experience() {
                               </a>
                             ) : (
                               <p className={`text-base font-semibold ${
-                                darkMode ? 'text-[#38BDF8]' : 'text-indigo-600'
+                                darkMode ? 'text-brand' : 'text-brand'
                               }`}>
                                 {exp.company}
                               </p>
                             )}
                           </div>
                           <div className={`flex flex-wrap items-center gap-4 mt-2 text-xs ${
-                            darkMode ? 'text-[#94A3B8]' : 'text-slate-500'
+                            darkMode ? 'text-ink-400' : 'text-ink-500'
                           }`}>
                             <span className="flex items-center gap-1.5">
-                              <Calendar size={13} className="text-[#6366F1]" />
+                              <Calendar size={13} className="text-brand" />
                               {exp.period}
                             </span>
                             <span className="flex items-center gap-1.5">
-                              <MapPin size={13} className="text-[#6366F1]" />
+                              <MapPin size={13} className="text-brand" />
                               {exp.location}
                             </span>
                           </div>
@@ -106,7 +103,7 @@ export default function Experience() {
                       </div>
 
                       <p className={`text-sm leading-relaxed mb-4 ${
-                        darkMode ? 'text-[#94A3B8]' : 'text-slate-600'
+                        darkMode ? 'text-ink-400' : 'text-ink-600'
                       }`}>
                         {exp.description}
                       </p>
@@ -115,7 +112,7 @@ export default function Experience() {
                       <button
                         onClick={() => setExpandedIndex(isExpanded ? -1 : i)}
                         className={`flex items-center gap-1.5 text-xs font-semibold mb-4 transition-colors ${
-                          darkMode ? 'text-[#38BDF8] hover:text-white' : 'text-indigo-600 hover:text-indigo-900'
+                          darkMode ? 'text-brand hover:text-white' : 'text-brand hover:text-brand'
                         }`}
                       >
                         {isExpanded ? 'Hide Key Achievements' : 'View Key Deliverables & Outcomes'}
@@ -129,9 +126,9 @@ export default function Experience() {
                         <ul className="space-y-2.5 mb-6">
                           {exp.highlights.map((h, j) => (
                             <li key={j} className="flex items-start gap-2.5">
-                              <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#38BDF8] flex-shrink-0" />
+                              <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-cta flex-shrink-0" />
                               <span className={`text-xs sm:text-sm leading-relaxed ${
-                                darkMode ? 'text-[#F8FAFC]/90' : 'text-slate-700'
+                                darkMode ? 'text-ink-50/90' : 'text-ink-700'
                               }`}>
                                 {h}
                               </span>
@@ -146,7 +143,7 @@ export default function Experience() {
                           <span
                             key={j}
                             className={`text-xs px-2.5 py-1 rounded-lg font-medium border ${
-                              darkMode ? 'bg-white/5 text-[#94A3B8] border-white/5' : 'bg-slate-100 text-slate-700 border-slate-200'
+                              darkMode ? 'bg-white/5 text-ink-400 border-white/5' : 'bg-ink-100 text-ink-700 border-ink-200'
                             }`}
                           >
                             {tech}

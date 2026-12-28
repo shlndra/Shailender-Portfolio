@@ -8,21 +8,18 @@ const whatIDo = [
     icon: Brain,
     title: 'AI & Machine Learning',
     description: 'Developing intelligent models, NLP pipelines, transformer-based conversational systems, and computer vision classification using Python, PyTorch, Scikit-Learn, and Hugging Face.',
-    gradient: 'from-violet-500 to-purple-600',
     tags: ['PyTorch', 'Transformers', 'NLP', 'Computer Vision']
   },
   {
     icon: Code2,
     title: 'Full-Stack Development',
     description: 'Architecting fast, responsive, and accessible web applications using React 19, Tailwind CSS, Node.js, and Python Flask with secure REST APIs.',
-    gradient: 'from-cyan-500 to-blue-600',
     tags: ['React 19', 'Tailwind CSS', 'Flask', 'REST APIs']
   },
   {
     icon: Database,
     title: 'Data Science & EDA',
     description: 'Transforming raw unstructured data into actionable insights through exploratory analysis, feature engineering, statistical modeling, and dynamic visual dashboards.',
-    gradient: 'from-emerald-500 to-teal-600',
     tags: ['Pandas', 'NumPy', 'Feature Engineering', 'Seaborn']
   },
 ];
@@ -55,41 +52,40 @@ export default function About() {
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <p className="text-sm font-semibold tracking-widest uppercase mb-3 text-violet-500 flex items-center justify-center gap-1.5">
+          <p className="text-sm font-semibold tracking-widest uppercase mb-3 text-quiet flex items-center justify-center gap-1.5">
             <Zap size={16} />
             Background & Mindset
           </p>
           <h2 className={`text-3xl md:text-5xl font-black mb-4 ${
-            darkMode ? 'text-white' : 'text-slate-900'
+            darkMode ? 'text-white' : 'text-ink-900'
           }`}>
-            Who I <span className="gradient-text">Am</span>
+            Who I Am
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-violet-500 to-cyan-500 mx-auto rounded-full" />
+          <div className="w-12 h-[3px] bg-signal mx-auto rounded-full" />
         </div>
 
         {/* Bio & Portrait Card */}
         <div className={`relative rounded-3xl p-6 sm:p-8 md:p-12 mb-16 overflow-hidden border ${
-          darkMode ? 'border-white/10 bg-[#111827]' : 'border-slate-200 bg-white shadow-xl'
+          darkMode ? 'border-white/10 bg-ink-850' : 'border-ink-200 bg-white shadow-xl'
         }`}>
           {/* Gradient accent top border */}
-          <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#6366F1] via-[#38BDF8] to-[#818CF8]" />
 
           <div className="grid lg:grid-cols-12 gap-10 items-center">
             {/* Portrait Spotlight Card (5 cols on lg) */}
             <div className="lg:col-span-5 flex flex-col items-center">
               <div className={`relative w-full max-w-sm rounded-3xl p-3 border shadow-2xl overflow-hidden ${
-                darkMode ? 'border-white/10 bg-[#080B12]' : 'border-slate-200 bg-slate-50'
+                darkMode ? 'border-white/10 bg-ink-900' : 'border-ink-200 bg-ink-50'
               }`}>
                 {/* Photo Switcher Toggle */}
                 <div className={`flex items-center justify-center p-1 rounded-2xl mb-3 border ${
-                  darkMode ? 'bg-black/40 backdrop-blur-md border-white/10' : 'bg-slate-200/70 border-slate-300'
+                  darkMode ? 'bg-black/40 backdrop-blur-md border-white/10' : 'bg-ink-200/70 border-ink-300'
                 }`}>
                   <button
                     onClick={() => setActivePhoto('executive')}
                     className={`flex-1 py-2 px-3 rounded-xl text-xs font-semibold transition-all duration-300 flex items-center justify-center gap-1.5 ${
                       activePhoto === 'executive'
-                        ? 'bg-gradient-to-r from-[#6366F1] to-[#38BDF8] text-white shadow-lg shadow-[#6366F1]/25'
-                        : darkMode ? 'text-[#94A3B8] hover:text-white' : 'text-slate-600 hover:text-slate-900'
+                        ? 'bg-cta hover:bg-cta-hover text-white'
+                        : darkMode ? 'text-ink-400 hover:text-white' : 'text-ink-600 hover:text-ink-900'
                     }`}
                   >
                     <span>👔 Founder & Exec</span>
@@ -98,8 +94,8 @@ export default function About() {
                     onClick={() => setActivePhoto('tech')}
                     className={`flex-1 py-2 px-3 rounded-xl text-xs font-semibold transition-all duration-300 flex items-center justify-center gap-1.5 ${
                       activePhoto === 'tech'
-                        ? 'bg-gradient-to-r from-[#6366F1] to-[#38BDF8] text-white shadow-lg shadow-[#6366F1]/25'
-                        : darkMode ? 'text-[#94A3B8] hover:text-white' : 'text-slate-600 hover:text-slate-900'
+                        ? 'bg-cta hover:bg-cta-hover text-white'
+                        : darkMode ? 'text-ink-400 hover:text-white' : 'text-ink-600 hover:text-ink-900'
                     }`}
                   >
                     <span>⚡ AI Engineer</span>
@@ -116,14 +112,14 @@ export default function About() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent pointer-events-none" />
                   
                   {/* Overlay Info */}
-                  <div className="absolute bottom-3 left-3 right-3 text-white">
-                    <span className="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 mb-1">
+                  <div className="dark absolute bottom-3 left-3 right-3 text-white">
+                    <span className="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-brand/20 text-brand border border-brand/30 mb-1">
                       {activePhoto === 'executive' ? 'Velrix Core' : 'Sushant University'}
                     </span>
                     <p className="text-base font-black">
                       {activePhoto === 'executive' ? 'Founder & Technical Lead' : 'B.Tech CSE (AI & ML)'}
                     </p>
-                    <p className="text-xs text-slate-300 mt-0.5">
+                    <p className="text-xs text-ink-300 mt-0.5">
                       {activePhoto === 'executive' ? 'MSME Certified • ₹2L+ Monthly Revenue' : 'Final Year (2023–2027) • Gurgaon'}
                     </p>
                   </div>
@@ -131,11 +127,11 @@ export default function About() {
 
                 {/* Card Footer Status */}
                 <div className="mt-3 px-2 flex items-center justify-between text-xs">
-                  <span className="flex items-center gap-1 text-slate-400 font-medium">
-                    <MapPin size={13} className="text-violet-400" />
+                  <span className="flex items-center gap-1 text-quiet font-medium">
+                    <MapPin size={13} className="text-brand" />
                     {personalInfo.location}
                   </span>
-                  <span className="flex items-center gap-1.5 text-emerald-400 font-semibold">
+                  <span className="flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 font-semibold">
                     <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse inline-block" />
                     Available to Hire
                   </span>
@@ -145,16 +141,16 @@ export default function About() {
 
             {/* Bio Text & Actions (7 cols on lg) */}
             <div className="lg:col-span-7">
-              <h3 className={`text-2xl sm:text-3xl font-black mb-4 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
+              <h3 className={`text-2xl sm:text-3xl font-black mb-4 ${darkMode ? 'text-white' : 'text-ink-900'}`}>
                 Bridging Intelligent Models with High-Impact Applications
               </h3>
               <p className={`text-base md:text-lg leading-relaxed mb-5 ${
-                darkMode ? 'text-slate-300' : 'text-slate-700'
+                darkMode ? 'text-ink-300' : 'text-ink-700'
               }`}>
                 {personalInfo.bio}
               </p>
               <p className={`text-sm md:text-base leading-relaxed mb-6 ${
-                darkMode ? 'text-slate-400' : 'text-slate-600'
+                darkMode ? 'text-ink-400' : 'text-ink-600'
               }`}>
                 My approach to software and AI blends strong mathematical foundations with a relentless drive for building delightful, scalable user experiences. From training custom machine learning classifiers to orchestrating real-time telematics dashboards, I focus on measurable outcomes.
               </p>
@@ -171,12 +167,12 @@ export default function About() {
                     darkMode ? 'bg-white/2 border-white/5 hover:bg-white/5' : 'bg-black/2 border-black/5 hover:bg-black/5'
                   }`}>
                     <div className="flex items-center gap-2 mb-1">
-                      <Icon size={14} className="text-violet-400" />
-                      <span className={`text-[11px] font-medium uppercase tracking-wider ${darkMode ? 'text-slate-500' : 'text-slate-500'}`}>
+                      <Icon size={14} className="text-brand" />
+                      <span className={`text-[11px] font-medium uppercase tracking-wider ${darkMode ? 'text-ink-400' : 'text-ink-500'}`}>
                         {label}
                       </span>
                     </div>
-                    <p className={`text-xs sm:text-sm font-semibold truncate ${darkMode ? 'text-slate-200' : 'text-slate-800'}`}>
+                    <p className={`text-xs sm:text-sm font-semibold truncate ${darkMode ? 'text-ink-200' : 'text-ink-800'}`}>
                       {value}
                     </p>
                   </div>
@@ -190,7 +186,7 @@ export default function About() {
                   target="_blank"
                   rel="noopener noreferrer"
                   download="Shailender_Resume.pdf"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm bg-gradient-to-r from-[#6366F1] to-[#38BDF8] text-white shadow-lg shadow-[#6366F1]/20 hover:opacity-95 transition-all magnetic-btn"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm bg-cta hover:bg-cta-hover text-white transition-all magnetic-btn"
                 >
                   <FileText size={16} />
                   <span>Resume (PDF)</span>
@@ -204,8 +200,8 @@ export default function About() {
                     rel="noopener noreferrer"
                     className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm border transition-all magnetic-btn ${
                       darkMode
-                        ? 'border-white/10 text-[#38BDF8] hover:text-white hover:bg-white/5'
-                        : 'border-slate-300 text-indigo-600 hover:bg-indigo-50 bg-white shadow-sm'
+                        ? 'border-white/10 text-brand hover:text-white hover:bg-white/5'
+                        : 'border-ink-300 text-brand hover:bg-ink-100 bg-white shadow-sm'
                     }`}
                   >
                     <Award size={16} />
@@ -219,8 +215,8 @@ export default function About() {
                   onClick={(e) => { e.preventDefault(); document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' }); }}
                   className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm border transition-all magnetic-btn ${
                     darkMode
-                      ? 'border-white/10 text-[#F8FAFC] hover:bg-white/5'
-                      : 'border-slate-300 text-slate-800 hover:bg-slate-100 bg-white shadow-sm'
+                      ? 'border-white/10 text-ink-50 hover:bg-white/5'
+                      : 'border-ink-300 text-ink-800 hover:bg-ink-100 bg-white shadow-sm'
                   }`}
                 >
                   Let's Talk
@@ -232,7 +228,7 @@ export default function About() {
 
         {/* What I Do Cards */}
         <div className="mb-16">
-          <h3 className={`text-xl font-bold mb-8 text-center ${darkMode ? 'text-white' : 'text-slate-900'}`}>
+          <h3 className={`text-xl font-bold mb-8 text-center ${darkMode ? 'text-white' : 'text-ink-900'}`}>
             Areas of Specialization
           </h3>
           <div className="grid md:grid-cols-3 gap-6">
@@ -240,22 +236,22 @@ export default function About() {
               <div
                 key={i}
                 className={`group relative p-8 rounded-2xl card-hover overflow-hidden border flex flex-col justify-between ${
-                  darkMode ? 'glass border-white/5 hover:border-violet-500/40' : 'glass-light border-black/5 hover:border-violet-500/40'
+                  darkMode ? 'panel border-white/5 hover:border-brand/40' : 'panel-light border-black/5 hover:border-brand/40'
                 }`}
               >
                 <div>
-                  <div className={`inline-flex p-3.5 rounded-2xl bg-gradient-to-br ${item.gradient} mb-6 shadow-lg shadow-violet-500/20`}>
-                    <item.icon size={26} className="text-white" />
+                  <div className="inline-flex p-3.5 rounded-2xl bg-brand/10 mb-6">
+                    <item.icon size={26} className="text-brand" />
                   </div>
                   
                   <h4 className={`text-xl font-bold mb-3 ${
-                    darkMode ? 'text-white' : 'text-slate-900'
+                    darkMode ? 'text-white' : 'text-ink-900'
                   }`}>
                     {item.title}
                   </h4>
                   
                   <p className={`text-sm leading-relaxed mb-6 ${
-                    darkMode ? 'text-slate-400' : 'text-slate-600'
+                    darkMode ? 'text-ink-400' : 'text-ink-600'
                   }`}>
                     {item.description}
                   </p>
@@ -264,7 +260,7 @@ export default function About() {
                 <div className="flex flex-wrap gap-1.5 pt-4 border-t border-white/5">
                   {item.tags.map((tag, j) => (
                     <span key={j} className={`text-xs px-2.5 py-1 rounded-md font-medium ${
-                      darkMode ? 'bg-white/5 text-slate-300' : 'bg-black/5 text-slate-700'
+                      darkMode ? 'bg-white/5 text-ink-300' : 'bg-black/5 text-ink-700'
                     }`}>
                       {tag}
                     </span>
@@ -277,13 +273,13 @@ export default function About() {
 
         {/* Why Recruiters Hire Me */}
         <div className={`rounded-3xl p-8 md:p-10 border ${
-          darkMode ? 'border-white/10 bg-[#111827]' : 'border-slate-200 bg-white shadow-xl'
+          darkMode ? 'border-white/10 bg-ink-850' : 'border-ink-200 bg-white shadow-xl'
         }`}>
           <div className="text-center max-w-2xl mx-auto mb-8">
-            <span className="text-xs font-semibold px-3 py-1 rounded-full bg-[#6366F1]/10 text-[#818CF8] border border-[#6366F1]/20 uppercase tracking-widest">
+            <span className="text-xs font-semibold px-3 py-1 rounded-full bg-brand/10 text-brand border border-brand/20 uppercase tracking-widest">
               Recruiter Snapshot
             </span>
-            <h3 className={`text-2xl font-black mt-3 ${darkMode ? 'text-[#F8FAFC]' : 'text-slate-900'}`}>
+            <h3 className={`text-2xl font-black mt-3 ${darkMode ? 'text-ink-50' : 'text-ink-900'}`}>
               Why I Bring Immediate Value to Your Engineering Team
             </h3>
           </div>
@@ -291,16 +287,16 @@ export default function About() {
           <div className="grid md:grid-cols-2 gap-6">
             {recruiterHighlights.map((point, i) => (
               <div key={i} className={`p-5 rounded-2xl flex items-start gap-4 transition-colors border ${
-                darkMode ? 'bg-[#080B12] border-white/5' : 'bg-slate-50 border-slate-200'
+                darkMode ? 'bg-ink-900 border-white/5' : 'bg-ink-50 border-ink-200'
               }`}>
-                <div className="p-2 rounded-xl bg-emerald-500/10 text-emerald-400 flex-shrink-0 mt-0.5">
+                <div className="p-2 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex-shrink-0 mt-0.5">
                   <CheckCircle2 size={18} />
                 </div>
                 <div>
-                  <h4 className={`text-base font-bold mb-1 ${darkMode ? 'text-[#F8FAFC]' : 'text-slate-900'}`}>
+                  <h4 className={`text-base font-bold mb-1 ${darkMode ? 'text-ink-50' : 'text-ink-900'}`}>
                     {point.title}
                   </h4>
-                  <p className={`text-sm leading-relaxed ${darkMode ? 'text-[#94A3B8]' : 'text-slate-600'}`}>
+                  <p className={`text-sm leading-relaxed ${darkMode ? 'text-ink-400' : 'text-ink-600'}`}>
                     {point.desc}
                   </p>
                 </div>

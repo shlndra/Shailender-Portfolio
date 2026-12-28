@@ -67,7 +67,6 @@ export default function App() {
     return saved !== null ? saved === 'dark' : true;
   });
 
-  const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
   const [pathname, setPathname] = useState(() =>
     typeof window !== 'undefined' ? window.location.pathname : '/'
   );
@@ -113,48 +112,13 @@ export default function App() {
     }
   }, [darkMode]);
 
-  // Track mouse for gradient spotlight
-  useEffect(() => {
-    const handleMouseMove = (e) => {
-      setMousePos({ x: e.clientX, y: e.clientY });
-    };
-    window.addEventListener('mousemove', handleMouseMove);
-    return () => window.removeEventListener('mousemove', handleMouseMove);
-  }, []);
-
   return (
     <ThemeContext.Provider value={{ darkMode, setDarkMode }}>
-      <div className={`min-h-screen relative transition-colors duration-500 noise-overlay ${
+      <div className={`min-h-screen relative transition-colors duration-500 ${
         darkMode 
-          ? 'bg-[#080B12] text-[#F8FAFC]' 
-          : 'bg-[#fafafa] text-slate-900'
+          ? 'bg-ink-900 text-ink-50' 
+          : 'bg-ink-50 text-ink-900'
       }`}>
-        {/* Mouse-following gradient spotlight */}
-        {darkMode && (
-          <div
-            className="fixed inset-0 z-0 pointer-events-none transition-opacity duration-300"
-            style={{
-              background: `radial-gradient(600px circle at ${mousePos.x}px ${mousePos.y}px, rgba(124, 58, 237, 0.06), transparent 40%)`
-            }}
-          />
-        )}
-
-        {/* Ambient gradient orbs */}
-        <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-          <div className={`absolute top-0 -left-40 w-[500px] h-[500px] rounded-full blur-[120px] ${
-            darkMode ? 'bg-violet-600/10' : 'bg-violet-400/10'
-          }`} />
-          <div className={`absolute top-1/3 -right-40 w-[400px] h-[400px] rounded-full blur-[120px] ${
-            darkMode ? 'bg-cyan-600/8' : 'bg-cyan-400/8'
-          }`} />
-          <div className={`absolute bottom-0 left-1/3 w-[600px] h-[400px] rounded-full blur-[120px] ${
-            darkMode ? 'bg-indigo-600/8' : 'bg-indigo-400/5'
-          }`} />
-        </div>
-
-        {/* Dot grid overlay */}
-        <div className={`fixed inset-0 z-0 pointer-events-none ${darkMode ? 'dot-grid' : 'dot-grid-light'}`} />
-
         {isLinksRoute ? (
           <LinksPage onOpenHome={() => navigateTo('/')} />
         ) : (

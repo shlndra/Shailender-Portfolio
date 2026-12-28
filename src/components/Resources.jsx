@@ -120,7 +120,7 @@ export default function Resources({ onOpenLinks }) {
         <div className="text-center mb-12">
           <p
             className={`text-sm font-semibold tracking-widest uppercase mb-3 flex items-center justify-center gap-1.5 ${
-              darkMode ? 'text-[#38BDF8]' : 'text-indigo-600'
+              darkMode ? 'text-brand' : 'text-brand'
             }`}
           >
             <Link2 size={16} />
@@ -128,16 +128,16 @@ export default function Resources({ onOpenLinks }) {
           </p>
           <h2
             className={`text-3xl md:text-5xl font-black mb-4 ${
-              darkMode ? 'text-[#F8FAFC]' : 'text-slate-900'
+              darkMode ? 'text-ink-50' : 'text-ink-900'
             }`}
           >
             {resourcesMeta.headingStart}{' '}
-            <span className="gradient-text">{resourcesMeta.headingHighlight}</span>
+            <span>{resourcesMeta.headingHighlight}</span>
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-[#6366F1] to-[#38BDF8] mx-auto rounded-full mb-4" />
+          <div className="w-12 h-[3px] bg-signal mx-auto rounded-full mb-4" />
           <p
             className={`max-w-2xl mx-auto text-sm md:text-base ${
-              darkMode ? 'text-[#94A3B8]' : 'text-slate-600'
+              darkMode ? 'text-ink-400' : 'text-ink-600'
             }`}
           >
             {resourcesMeta.subtitle}
@@ -148,25 +148,25 @@ export default function Resources({ onOpenLinks }) {
         <div
           className={`mb-10 rounded-2xl border p-4 sm:p-5 flex flex-col md:flex-row md:items-center justify-between gap-4 ${
             darkMode
-              ? 'bg-[#111827] border-white/10'
-              : 'bg-white border-slate-200 shadow-lg'
+              ? 'bg-ink-850 border-white/10'
+              : 'bg-white border-ink-200 shadow-lg'
           }`}
         >
           <div className="flex items-start sm:items-center gap-3.5">
-            <div className="p-2.5 rounded-xl bg-gradient-to-br from-[#6366F1] to-[#38BDF8] text-white shadow-md shadow-[#6366F1]/25 flex-shrink-0">
+            <div className="p-2.5 rounded-xl bg-cta hover:bg-cta-hover text-white  flex-shrink-0">
               <Download size={20} />
             </div>
             <div>
               <p
                 className={`text-sm sm:text-base font-bold ${
-                  darkMode ? 'text-[#F8FAFC]' : 'text-slate-900'
+                  darkMode ? 'text-ink-50' : 'text-ink-900'
                 }`}
               >
                 Using this as a Linktree? Share the dedicated bio page:
               </p>
               <p
                 className={`text-xs sm:text-sm font-mono mt-0.5 break-all ${
-                  darkMode ? 'text-[#38BDF8]' : 'text-indigo-600'
+                  darkMode ? 'text-brand' : 'text-brand'
                 }`}
               >
                 {bioUrlLabel}
@@ -180,10 +180,10 @@ export default function Resources({ onOpenLinks }) {
               onClick={() => handleCopy('bio-link', resourcesMeta.linksPath)}
               className={`inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold border transition-all cursor-pointer ${
                 copiedId === 'bio-link'
-                  ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-500'
+                  ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400'
                   : darkMode
-                    ? 'bg-white/5 hover:bg-white/10 text-[#F8FAFC] border-white/10'
-                    : 'bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200'
+                    ? 'bg-white/5 hover:bg-white/10 text-ink-50 border-white/10'
+                    : 'bg-ink-100 hover:bg-ink-200 text-ink-800 border-ink-200'
               }`}
             >
               {copiedId === 'bio-link' ? <Check size={15} /> : <Copy size={15} />}
@@ -193,7 +193,7 @@ export default function Resources({ onOpenLinks }) {
             <a
               href={resourcesMeta.linksPath}
               onClick={handleOpenLinksClick}
-              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-white bg-gradient-to-r from-[#6366F1] to-[#38BDF8] shadow-md shadow-[#6366F1]/25 hover:opacity-95 transition-all magnetic-btn"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-white bg-cta hover:bg-cta-hover  transition-all magnetic-btn"
             >
               <span>Open Bio Page</span>
               <ArrowUpRight size={15} />
@@ -212,10 +212,10 @@ export default function Resources({ onOpenLinks }) {
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 cursor-pointer ${
                   selectedCategory === cat
-                    ? 'bg-gradient-to-r from-[#6366F1] to-[#38BDF8] text-white shadow-lg shadow-[#6366F1]/25'
+                    ? 'bg-cta hover:bg-cta-hover text-white '
                     : darkMode
-                      ? 'bg-[#111827] text-[#94A3B8] border border-white/5 hover:border-white/20 hover:text-white'
-                      : 'bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 hover:text-slate-900'
+                      ? 'bg-ink-850 text-ink-400 border border-white/5 hover:border-white/20 hover:text-white'
+                      : 'bg-ink-100 text-ink-700 border border-ink-200 hover:bg-ink-200 hover:text-ink-900'
                 }`}
               >
                 {cat}
@@ -228,7 +228,7 @@ export default function Resources({ onOpenLinks }) {
             <Search
               size={16}
               className={`absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none ${
-                darkMode ? 'text-[#94A3B8]' : 'text-slate-400'
+                darkMode ? 'text-ink-400' : 'text-ink-400'
               }`}
             />
             <input
@@ -239,8 +239,8 @@ export default function Resources({ onOpenLinks }) {
               aria-label="Search resources"
               className={`w-full pl-10 pr-9 py-2.5 rounded-xl border text-sm outline-none transition-colors ${
                 darkMode
-                  ? 'bg-[#111827] border-white/10 text-[#F8FAFC] placeholder:text-[#94A3B8]/60 focus:border-[#38BDF8]'
-                  : 'bg-white border-slate-200 text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 shadow-sm'
+                  ? 'bg-ink-850 border-white/10 text-ink-50 placeholder:text-ink-400/60 focus:border-brand'
+                  : 'bg-white border-ink-200 text-ink-900 placeholder:text-ink-400 focus:border-brand shadow-sm'
               }`}
             />
             {query && (
@@ -250,8 +250,8 @@ export default function Resources({ onOpenLinks }) {
                 aria-label="Clear search"
                 className={`absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-md transition-colors cursor-pointer ${
                   darkMode
-                    ? 'text-[#94A3B8] hover:text-white hover:bg-white/10'
-                    : 'text-slate-400 hover:text-slate-700 hover:bg-slate-100'
+                    ? 'text-ink-400 hover:text-white hover:bg-white/10'
+                    : 'text-ink-400 hover:text-ink-700 hover:bg-ink-100'
                 }`}
               >
                 <X size={14} />
@@ -274,8 +274,8 @@ export default function Resources({ onOpenLinks }) {
                   id={`resource-${item.id}`}
                   className={`group rounded-2xl border card-hover flex flex-col justify-between transition-colors ${
                     darkMode
-                      ? 'bg-[#111827] border-white/10 hover:border-[#6366F1]/40'
-                      : 'bg-white border-slate-200 hover:border-indigo-300 shadow-lg'
+                      ? 'bg-ink-850 border-white/10 hover:border-brand/40'
+                      : 'bg-white border-ink-200 hover:border-brand shadow-lg'
                   }`}
                 >
                   <div className="p-5 sm:p-6">
@@ -285,8 +285,8 @@ export default function Resources({ onOpenLinks }) {
                         <span
                           className={`text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full border ${
                             darkMode
-                              ? 'bg-[#6366F1]/15 text-[#818CF8] border-[#6366F1]/25'
-                              : 'bg-indigo-50 text-indigo-700 border-indigo-200'
+                              ? 'bg-brand/15 text-brand border-brand/25'
+                              : 'bg-ink-100 text-brand border-ink-200'
                           }`}
                         >
                           {item.category}
@@ -308,8 +308,8 @@ export default function Resources({ onOpenLinks }) {
                       <span
                         className={`text-[11px] font-mono font-semibold px-2 py-0.5 rounded-md border flex-shrink-0 ${
                           darkMode
-                            ? 'bg-white/5 text-[#38BDF8] border-white/10'
-                            : 'bg-sky-50 text-sky-700 border-sky-200'
+                            ? 'bg-white/5 text-brand border-white/10'
+                            : 'bg-ink-100 text-brand border-ink-200'
                         }`}
                       >
                         {item.type}
@@ -321,8 +321,8 @@ export default function Resources({ onOpenLinks }) {
                       <div
                         className={`p-2.5 rounded-xl flex-shrink-0 ${
                           darkMode
-                            ? 'bg-gradient-to-br from-[#6366F1]/20 to-[#38BDF8]/20 text-[#38BDF8]'
-                            : 'bg-indigo-50 text-indigo-600'
+                            ? 'bg-brand/10 text-brand'
+                            : 'bg-ink-100 text-brand'
                         }`}
                       >
                         <Icon size={20} />
@@ -331,8 +331,8 @@ export default function Resources({ onOpenLinks }) {
                         <h3
                           className={`text-base sm:text-lg font-bold leading-snug transition-colors ${
                             darkMode
-                              ? 'text-[#F8FAFC] group-hover:text-[#38BDF8]'
-                              : 'text-slate-900 group-hover:text-indigo-600'
+                              ? 'text-ink-50 group-hover:text-brand'
+                              : 'text-ink-900 group-hover:text-brand'
                           }`}
                         >
                           {item.title}
@@ -340,7 +340,7 @@ export default function Resources({ onOpenLinks }) {
                         {item.dateAdded && (
                           <p
                             className={`text-[11px] mt-0.5 ${
-                              darkMode ? 'text-[#94A3B8]/80' : 'text-slate-500'
+                              darkMode ? 'text-ink-400' : 'text-ink-500'
                             }`}
                           >
                             {item.dateAdded}
@@ -351,7 +351,7 @@ export default function Resources({ onOpenLinks }) {
 
                     <p
                       className={`text-sm leading-relaxed ${
-                        darkMode ? 'text-[#94A3B8]' : 'text-slate-600'
+                        darkMode ? 'text-ink-400' : 'text-ink-600'
                       }`}
                     >
                       {item.description}
@@ -361,7 +361,7 @@ export default function Resources({ onOpenLinks }) {
                   {/* Card Footer Actions */}
                   <div
                     className={`px-5 pb-5 pt-3 flex items-center gap-2 border-t ${
-                      darkMode ? 'border-white/5' : 'border-slate-100'
+                      darkMode ? 'border-white/5' : 'border-ink-100'
                     }`}
                   >
                     <a
@@ -375,10 +375,10 @@ export default function Resources({ onOpenLinks }) {
                           })}
                       className={`flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all ${
                         item.isDownload || item.featured
-                          ? 'text-white bg-gradient-to-r from-[#6366F1] to-[#38BDF8] shadow-md shadow-[#6366F1]/20 hover:opacity-95'
+                          ? 'text-white bg-cta hover:bg-cta-hover '
                           : darkMode
-                            ? 'bg-white/5 hover:bg-white/10 text-[#F8FAFC] border border-white/10'
-                            : 'bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200'
+                            ? 'bg-white/5 hover:bg-white/10 text-ink-50 border border-white/10'
+                            : 'bg-ink-100 hover:bg-ink-200 text-ink-800 border border-ink-200'
                       }`}
                     >
                       {item.isDownload ? <Download size={14} /> : <ExternalLink size={14} />}
@@ -394,8 +394,8 @@ export default function Resources({ onOpenLinks }) {
                         aria-label={item.secondaryLabel || 'View Source'}
                         className={`p-2.5 rounded-xl border transition-all ${
                           darkMode
-                            ? 'bg-white/5 hover:bg-white/10 text-[#94A3B8] hover:text-white border-white/10'
-                            : 'bg-slate-100 hover:bg-slate-200 text-slate-700 hover:text-slate-900 border-slate-200'
+                            ? 'bg-white/5 hover:bg-white/10 text-ink-400 hover:text-white border-white/10'
+                            : 'bg-ink-100 hover:bg-ink-200 text-ink-700 hover:text-ink-900 border-ink-200'
                         }`}
                       >
                         <Github size={15} />
@@ -409,10 +409,10 @@ export default function Resources({ onOpenLinks }) {
                       aria-label={isCopied ? 'Link copied' : `Copy link for ${item.title}`}
                       className={`p-2.5 rounded-xl border transition-all cursor-pointer ${
                         isCopied
-                          ? 'bg-emerald-500/10 text-emerald-500 border-emerald-500/30'
+                          ? 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/30'
                           : darkMode
-                            ? 'bg-white/5 hover:bg-white/10 text-[#94A3B8] hover:text-white border-white/10'
-                            : 'bg-slate-100 hover:bg-slate-200 text-slate-700 hover:text-slate-900 border-slate-200'
+                            ? 'bg-white/5 hover:bg-white/10 text-ink-400 hover:text-white border-white/10'
+                            : 'bg-ink-100 hover:bg-ink-200 text-ink-700 hover:text-ink-900 border-ink-200'
                       }`}
                     >
                       {isCopied ? <Check size={15} /> : <Copy size={15} />}
@@ -425,10 +425,10 @@ export default function Resources({ onOpenLinks }) {
         ) : (
           <div
             className={`rounded-2xl border p-10 text-center ${
-              darkMode ? 'bg-[#111827] border-white/10' : 'bg-white border-slate-200 shadow-sm'
+              darkMode ? 'bg-ink-850 border-white/10' : 'bg-white border-ink-200 shadow-sm'
             }`}
           >
-            <p className={`text-sm mb-4 ${darkMode ? 'text-[#94A3B8]' : 'text-slate-600'}`}>
+            <p className={`text-sm mb-4 ${darkMode ? 'text-ink-400' : 'text-ink-600'}`}>
               No resources matched "{query}" in {selectedCategory}.
             </p>
             <button
@@ -437,7 +437,7 @@ export default function Resources({ onOpenLinks }) {
                 setQuery('');
                 setSelectedCategory('All');
               }}
-              className="px-4 py-2 rounded-xl text-xs font-semibold text-white bg-gradient-to-r from-[#6366F1] to-[#38BDF8] cursor-pointer"
+              className="px-4 py-2 rounded-xl text-xs font-semibold text-white bg-cta hover:bg-cta-hover cursor-pointer"
             >
               Reset Filters
             </button>
