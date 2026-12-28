@@ -6,7 +6,7 @@
 
 export const IG_HANDLE = "@velrixcoreai";
 export const LINKS_URL = "https://shailender.live/links";
-export const DEFAULT_GUIDE_ID = "up-pharmacy-fsda-website-qr-compliance-guide";
+export const DEFAULT_GUIDE_ID = "dec-2026-big4-ai-war-cheat-sheet-2027";
 
 export const guidesById = {
   "meta-muse-ai-setup-guide": {
@@ -146,6 +146,12 @@ export const guidesById = {
     "title": "UP Pharmacy Website & QR Rule Guide",
     "keyword": "med",
     "pdfUrl": "https://shailender.live/resources/up-pharmacy-fsda-website-qr-compliance-guide.pdf"
+  },
+  "dec-2026-big4-ai-war-cheat-sheet-2027": {
+    "id": "dec-2026-big4-ai-war-cheat-sheet-2027",
+    "title": "Big-4 AI Cheat Sheet (2027 Edition)",
+    "keyword": "ai27",
+    "pdfUrl": "https://shailender.live/resources/dec-2026-big4-ai-war-cheat-sheet-2027.pdf"
   }
 };
 

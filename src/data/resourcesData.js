@@ -46,6 +46,21 @@ export const resourcesMeta = {
 
 export const resourcesData = [
   {
+    id: "dec-2026-big4-ai-war-cheat-sheet-2027",
+    title: "Big-4 AI Cheat Sheet (2027 Edition)",
+    description:
+      "Colorful 2-page visual cheat sheet comparing all 4 major December 2026 AI drops: OpenAI GPT-6.3 Astra + Skydive (Dec 11), Anthropic Claude Opus 5.6 & free-default Sonnet 5.6 (Dec 21), Google Gemini 4 Live (Dec 2) & Gemini Helium (Dec 18), and Meta Apache 2.0 Muse Glimmer 1.5 30B (Dec 18) — with pricing chart, pick-your-AI matrix, copy-paste prompts, and official portal links.",
+    category: "Guides",
+    type: "PDF",
+    url: "/resources/dec-2026-big4-ai-war-cheat-sheet-2027.pdf",
+    isDownload: true,
+    filename: "dec-2026-big4-ai-war-cheat-sheet-2027.pdf",
+    actionLabel: "Download Guide",
+    icon: "book",
+    featured: true,
+    dateAdded: "Dec 2026",
+  },
+  {
     id: "up-pharmacy-fsda-website-qr-compliance-guide",
     title: "UP Pharmacy Website & QR Rule Guide",
     description:
